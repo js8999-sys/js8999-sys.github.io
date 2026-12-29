@@ -7,12 +7,12 @@
 <meta name="description" content="생년월일시로 만세력 원국(사주팔자)을 계산해 십신 분포·12운성·신살을 뽑고, 두 사람의 천간·지지·지장간 합충형해와 암합, 2026·2027 월별 위험 구간까지 짚어 주는 무료 명리 관계 분석.">
 <link rel="canonical" href="https://js8999-sys.github.io/saju/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="author" content="밤의결 · 시가">
+<meta name="author" content="밤의결">
 <meta name="theme-color" content="#0d111a">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230d111a'/%3E%3Cpath%20d='M41%2013a20%2020%200%201%200%2011%2035%2017%2017%200%201%201-11-35z'%20fill='%23c9a86a'/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/saju/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="밤의결 · 시가">
+<meta property="og:site_name" content="밤의결">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="밤의결 · 명리 관계 패턴 분석">
 <meta property="og:description" content="두 사람의 만세력 원국을 십신·합충형해·암합까지 전수 교차해 반복되는 관계 구조와 월별 구간을 짚습니다.">
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"밤의결 · 명리 관계 패턴 분석","alternateName":"밤의결 만세력 원국 분석","url":"https://js8999-sys.github.io/saju/","inLanguage":"ko","applicationCategory":"LifestyleApplication","operatingSystem":"Any","browserRequirements":"JavaScript 지원 브라우저","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"생년월일시로 만세력 원국을 계산해 십신 분포·12운성·신살을 뽑고, 두 사람의 천간·지지·지장간 합충형해와 암합, 2026·2027 월별 위험 구간을 짚어 주는 무료 명리 분석.","publisher":{"@type":"Organization","name":"밤의결 · 시가","url":"https://js8999-sys.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"밤의결 · 명리 관계 패턴 분석","alternateName":"밤의결 만세력 원국 분석","url":"https://js8999-sys.github.io/saju/","inLanguage":"ko","applicationCategory":"LifestyleApplication","operatingSystem":"Any","browserRequirements":"JavaScript 지원 브라우저","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"생년월일시로 만세력 원국을 계산해 십신 분포·12운성·신살을 뽑고, 두 사람의 천간·지지·지장간 합충형해와 암합, 2026·2027 월별 위험 구간을 짚어 주는 무료 명리 분석.","publisher":{"@type":"Organization","name":"밤의결","url":"https://js8999-sys.github.io/saju/"}}</script>
 <style>
 /*
   Three things this page could be:
@@ -917,7 +917,7 @@ function calcSaju(y, m, d, hour, min, unknownTime, offsetMin) {
       if (afterStart && beforeEnd) dstApplied = true;
     }
   });
-  // 1954-03-21 ~ 1961-08-09: 표준시가 UTC+8:30 (동경 127.5°)
+  // 1954-03-21 ~ 1961-08-09: 표준시는 UTC+8:30 (동경 127.5°)
   var tzMin = 540;
   if (y > 1954 && y < 1961) tzMin = 510;
   else if (y === 1954 && (m > 3 || (m === 3 && d >= 21))) tzMin = 510;
@@ -2198,17 +2198,17 @@ function reportHTML() {
       b1 = "상대가 먼저 닫았을 때 '진짜 정리'와 '감정 과열로 닫기'는 72시간 안의 반응과 마지막 문장의 종결에서 갈린다. 이 원국은 " +
         topC.name + "이 걸린 달에 같은 대화가 다른 말로 다시 올라오고, " + asym[1].verdict + " " +
         (c.hidden > 0 ? "지장간 합 " + c.hidden + "쌍이 남아 다시 당긴다. " : "다시 파고들 시간이 길어진다. ") +
-        "본문에는 이 조합의 방아쇠 문장 3개와 체크리스트 12문항이 들어간다.";
+        "본문에는 이 조합의 방아쇠 문장 3개와 점검 문항 12개가 들어간다.";
     } else {
       t1 = "겉글자 지지 충·형·해는 0쌍 — 대신 육합 " + c.six + "쌍, 지장간 암합 " + c.hidden + "쌍이 잡힌다. 끊기보다 늘어지는 쪽으로 기운다. " +
         "일간은 " + P.daymaster.label + " — " + P.daymaster.tag + ".";
       b1 = "겉으로 부딪히는 글자가 없어 '싸워서 끝나는' 구조가 아니다. 대신 " + asym[1].verdict + " " +
         (c.hidden > 0 ? "지장간 합 " + c.hidden + "쌍이 남아 식은 뒤에도 다시 당긴다. " : "") +
-        "본문에는 이 조합에서 끊기를 미루게 만드는 문장 3개와 체크리스트 12문항이 들어간다.";
+        "본문에는 이 조합에서 끊기를 미루게 만드는 문장 3개와 점검 문항 12개가 들어간다.";
     }
     cards += '<div class="lock-card"><div class="lock-head"><span class="lock-title">01. ' + A.dayMaster + ' × ' + B.dayMaster + ' 조합의 진짜 종료 vs 가짜 닫기</span><span class="lock-tag">잠김</span></div>' +
       '<p class="teaser">' + esc(t1) + '</p><p class="blurred">' + esc(b1) + '</p>' +
-      '<div class="lock-veil"><span>리포트 본문 · 체크리스트 12문항 포함</span><span>미리보기</span></div></div>';
+      '<div class="lock-veil"><span>리포트 본문 · 점검 문항 12개 포함</span><span>미리보기</span></div></div>';
 
     // 02
     var title2 = c.hidden > 0 ? "02. 속 지장간 암합 " + c.hidden + "쌍 — 못 끊는 진짜 이유" : "02. 속 지장간 암합 0쌍 — 끌림이 겉에만 걸린 구조";
@@ -2267,14 +2267,14 @@ function reportHTML() {
     if (topN) {
       var nWhere = posJi(topN.a) + " " + BRANCHES_HAN[topN.a.br] + " ↔ " + posJi(topN.b) + " " + BRANCHES_HAN[topN.b.br];
       t1 = "원국 안에서 " + nWhere + " — " + topN.rel.name + ". " + topN.rel.note + " 원국 내부 충·형·해는 총 " + natB.filter(function (x) { return ["clash", "form", "harm"].indexOf(x.rel.kind) >= 0; }).length + "쌍.";
-      b1 = "이 " + topN.rel.name + "은 세운·월운이 같은 글자를 밀어 넣는 달마다 다시 올라온다. " + A.type.name + " 유형 특유의 " + (A.type.blind[0] || "") + " 본문에는 이 자리의 방아쇠 문장 3개와 체크리스트 12문항이 들어간다.";
+      b1 = "이 " + topN.rel.name + "은 세운·월운이 같은 글자를 밀어 넣는 달마다 다시 올라온다. " + A.type.name + " 유형 특유의 " + (A.type.blind[0] || "") + " 본문에는 이 자리의 방아쇠 문장 3개와 점검 문항 12개가 들어간다.";
     } else {
       t1 = "원국 안에 지지 충·형·해가 0쌍 — 끊는 결정이 비교적 깔끔한 구조다. 대신 " + A.dayMaster + " 일주 특유의 " + A.type.name + " 패턴이 변수다.";
-      b1 = "겉글자 충돌이 없는 만큼 반복은 '싸움'이 아니라 '해석'에서 온다. 본문에는 이 일주가 같은 장면을 반복하게 만드는 문장 3개와 체크리스트 12문항이 들어간다.";
+      b1 = "겉글자 충돌이 없는 만큼 반복은 '싸움'이 아니라 '해석'에서 온다. 본문에는 이 일주가 같은 장면을 반복하게 만드는 문장 3개와 점검 문항 12개가 들어간다.";
     }
     cards += '<div class="lock-card"><div class="lock-head"><span class="lock-title">01. ' + A.dayMaster + ' 일주의 진짜 종료 vs 가짜 닫기</span><span class="lock-tag">잠김</span></div>' +
       '<p class="teaser">' + esc(t1) + '</p><p class="blurred">' + esc(b1) + '</p>' +
-      '<div class="lock-veil"><span>리포트 본문 · 체크리스트 12문항 포함</span><span>미리보기</span></div></div>';
+      '<div class="lock-veil"><span>리포트 본문 · 점검 문항 12개 포함</span><span>미리보기</span></div></div>';
 
     var hList2 = natH.slice(0, 2).map(function (u) {
       var r = u.rec;
