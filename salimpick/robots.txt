@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://js8999-sys.github.io/salimpick/sitemap.xml
