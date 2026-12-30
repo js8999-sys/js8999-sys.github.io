@@ -252,6 +252,56 @@ h2 { font-size: 22px; }
 .result-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .result-foot .back-btn { margin-top: 0; padding: 10px 6px; }
 
+/* Result actions: share + save hint */
+.res-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 12px; }
+.res-actions .edit-top { padding: 4px 2px; min-height: 44px; }
+.share-btn {
+  border: 1px solid rgba(83, 107, 94, 0.3); background: var(--sage-soft); color: var(--sage-deep);
+  font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 13px;
+  border-radius: 99px; min-height: 38px; cursor: pointer;
+}
+.share-btn:active { background: #dfe9df; }
+.share-btn:focus-visible, .sticky-cta:focus-visible { outline: 2px solid var(--sage); outline-offset: 2px; }
+.save-hint { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.55; text-align: center; }
+
+/* One-line reason right before each Coupang CTA */
+.cta-why {
+  margin: 0 0 8px; padding: 8px 11px; border-radius: 9px;
+  background: var(--sage-soft); font-size: 13px; line-height: 1.5; color: var(--ink);
+}
+.cta-why span {
+  display: inline-block; font-size: 11px; font-weight: 700; color: var(--sage-deep);
+  margin-right: 6px; letter-spacing: .01em;
+}
+
+/* Sticky CTA bar — visible only on the result screen */
+.sticky-buy {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px calc(10px + var(--safe-b));
+  background: rgba(255, 255, 255, 0.96); border-top: 1px solid var(--line);
+  box-shadow: 0 -8px 24px rgba(34, 36, 35, 0.10);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.sticky-buy[hidden] { display: none; }
+.sticky-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sticky-kicker { font-size: 10.5px; font-weight: 700; color: var(--rose-ink); letter-spacing: .01em; }
+.sticky-name { font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.35;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sticky-cta {
+  flex: 0 0 auto; width: auto; min-height: 46px; padding: 10px 16px;
+  font-size: 14px; border-radius: 12px; box-shadow: 0 6px 16px rgba(83, 107, 94, 0.25);
+}
+body.sticky-on .wrap { padding-bottom: calc(108px + var(--safe-b)); }
+
+/* Toast */
+.toast {
+  position: fixed; left: 50%; bottom: calc(92px + var(--safe-b)); transform: translateX(-50%); z-index: 50;
+  background: rgba(34, 36, 35, 0.92); color: #fff; font-size: 13px; padding: 10px 16px;
+  border-radius: 99px; max-width: calc(100vw - 40px); text-align: center; line-height: 1.45;
+}
+.toast[hidden] { display: none; }
+
 .ftc {
   font-size: 12px; color: var(--ink-2); line-height: 1.6;
   margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--line);
@@ -581,6 +631,12 @@ h2 { font-size: 22px; }
     <p class="ftc">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>※ 본 페이지의 제품 정보는 일반적인 화장품·생활용품 안내이며, 의학적 진단·치료·처방을 대신하지 않습니다. 붉은기·통증·부기가 심해지면 시술 병원에 문의하세요.</p>
   </section>
 </div>
+
+<div class="sticky-buy" id="sticky-buy" hidden>
+  <div class="sticky-info"><span class="sticky-kicker">내 기준 1순위 추천</span><span class="sticky-name" id="sticky-name"></span></div>
+  <a class="cta sticky-cta" id="sticky-cta" href="#" target="_blank" rel="sponsored nofollow noopener">쿠팡 가격 확인 →</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script>
 (function () {
@@ -974,7 +1030,7 @@ h2 { font-size: 22px; }
   /* ---------- HTML builders ---------- */
   function actionHtml(key, compact) {
     var cls = 'cta' + (compact ? ' sm' : '');
-    return '<a class="' + cls + '" href="' + esc(P[key].url) + '">쿠팡에서 구성·가격 확인 →</a>';
+    return '<a class="' + cls + '" href="' + esc(P[key].url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 구성·가격 확인 →</a>';
   }
 
   function stepCard(step, key, a, opt) {
@@ -993,12 +1049,45 @@ h2 { font-size: 22px; }
       '<div class="tip-box"><span class="tip-label">바르는 팁</span><p>' + esc(tip) + '</p></div>' +
       '<p class="caution"><span>주의</span>' + esc(p.caution) + '</p>' +
       (opt.note ? '<p class="budget-note">' + esc(opt.note) + '</p>' : '') +
+      '<p class="cta-why"><span>왜 이 제품</span> ' + esc(p.tag) + '</p>' +
       actionHtml(key, false) +
       '</article>';
   }
 
   var currentAvoid = [];
   var currentKey = '';
+  var lastAns = null;
+  var toastTimer = null;
+
+  function hideSticky() {
+    var s = document.getElementById('sticky-buy');
+    if (s) s.hidden = true;
+    document.body.classList.remove('sticky-on');
+  }
+  function toast(msg) {
+    var t = document.getElementById('toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.hidden = true; }, 2600);
+  }
+  function shareResult() {
+    if (!lastAns) return;
+    var path = lastAns.q1 === 'none' ? 'none' : 'post';
+    var text = '지금 내 피부에 맞는 4단계 회복 루틴 · ' + Q1[lastAns.q1].badge + ' · ' + Q2_BADGE[path][lastAns.q2] + ' · ' + Q3[lastAns.q3].badge;
+    var url = location.href.split('#')[0];
+    if (navigator.share) {
+      navigator.share({ title: '시가 · 시술 후 회복 루틴', text: text, url: url }).then(function () { toast('공유 창을 열었어요'); }, function () {});
+      return;
+    }
+    var val = text + ' ' + url;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(val).then(function () { toast('결과 요약과 링크를 복사했어요'); }, function () { toast('링크를 복사해 주세요: ' + url); });
+    } else {
+      toast('링크를 복사해 주세요: ' + url);
+    }
+  }
 
   function loadTicks() {
     try {
@@ -1059,7 +1148,10 @@ h2 { font-size: 22px; }
     }).join('');
 
     var html =
+      '<div class="res-actions">' +
       '<button type="button" class="edit-top" data-act="edit">← 답변 바꾸기</button>' +
+      '<button type="button" class="share-btn" data-act="share">결과 공유</button>' +
+      '</div>' +
       '<div class="result-head">' +
         '<div class="diag-badges">' + badges.map(function (b) { return '<span class="diag-badge">' + esc(b) + '</span>'; }).join('') + '</div>' +
         '<h2 class="res-h">지금 피부에 맞는<br>4단계 회복 루틴</h2>' +
@@ -1082,9 +1174,19 @@ h2 { font-size: 22px; }
       '<div class="result-foot">' +
         '<button type="button" class="back-btn" data-act="restart">↺ 다시 진단하기</button>' +
       '</div>' +
+      '<p class="save-hint">이 결과는 이 브라우저에 자동 저장돼요. 즐겨찾기해 두면 다음에 첫 화면의 ‘결과 다시 보기’로 바로 이어져요.</p>' +
       '<p class="ftc">※ 이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>본 진단은 개인의 피부 상태·시술 종류·회복 속도에 따라 달라질 수 있는 화장품 루틴 안내이며, 의학적 진단·치료·처방을 대신하지 않습니다. 붉은기·통증·부기가 심해지면 시술 병원에 문의하세요.</p>';
 
     document.getElementById('res-body').innerHTML = html;
+    lastAns = a;
+
+    var sticky = document.getElementById('sticky-buy');
+    if (sticky) {
+      document.getElementById('sticky-name').textContent = P[main].name;
+      document.getElementById('sticky-cta').setAttribute('href', P[main].url);
+      sticky.hidden = false;
+      document.body.classList.add('sticky-on');
+    }
 
     currentAvoid = loadTicks();
     currentAvoid.forEach(function (i) {
@@ -1129,6 +1231,7 @@ h2 { font-size: 22px; }
       sec.classList.toggle('active', Number(sec.getAttribute('data-step')) === step + 1);
     });
     document.getElementById('sr').classList.remove('active');
+    hideSticky();
     updateProgress();
     if (QUESTIONS[step] === 'q2') applyQ2Text();
     try { window.scrollTo(0, 0); } catch (e) {}
@@ -1235,6 +1338,7 @@ h2 { font-size: 22px; }
         var act = actBtn.getAttribute('data-act');
         if (act === 'edit') go(4);
         else if (act === 'restart') restart();
+        else if (act === 'share') shareResult();
       }
     });
 
