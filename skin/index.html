@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>시가 · 시술 후 10초 피부 루틴 매칭 | 시술 후 회복 루틴 무료 진단</title>
-<meta name="description" content="울쎄라·인모드·슈링크·토닝·리쥬란 후 회복 단계에 맞는 화장품 루틴을 5문항으로 찾아 주는 무료 진단. 시기별 피해야 할 성분 3가지와 추천 제품 10종을 한 화면에 정리합니다.">
+<meta name="description" content="울쎄라·인모드·슈링크·토닝·리쥬란 후 회복 단계에 맞는 화장품 루틴을 5문항으로 찾아 주는 무료 진단. 시기별 피해야 할 성분 3가지와 추천 제품 10종과 겨울 베스트 6종을 한 화면에 정리합니다.">
 <link rel="canonical" href="https://js8999-sys.github.io/skin/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="시가">
@@ -269,6 +269,42 @@ h2 { font-size: 22px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- FTC notice bar (top) ---------- */
+.ftc-top {
+  font-size: 11.5px; color: var(--ink-2); line-height: 1.55;
+  background: #fbf7f1; border: 1px solid rgba(184, 139, 114, 0.35);
+  border-radius: 10px; padding: 9px 12px; margin: 0 0 14px;
+}
+.hub-nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 16px; }
+.hub-nav a {
+  font-size: 12.5px; font-weight: 600; color: var(--sage-deep); text-decoration: none;
+  background: var(--sage-soft); border: 1px solid rgba(83, 107, 94, 0.25);
+  padding: 6px 11px; border-radius: 99px;
+}
+
+/* ---------- Shop hub sections ---------- */
+.shop { margin-top: 38px; padding-top: 26px; border-top: 1px solid var(--line); }
+.shop-sec { margin-bottom: 34px; }
+.shop-kicker { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--rose-ink);
+  background: var(--rose-soft); padding: 4px 10px; border-radius: 99px; margin-bottom: 8px; letter-spacing: .01em; }
+.shop-h { font-family: "Hahmlet", serif; font-size: 23px; font-weight: 600; line-height: 1.36; margin: 0 0 6px; }
+.shop-sub { font-size: 13px; color: var(--ink-2); margin: 0 0 6px; line-height: 1.6; }
+.shop-note { font-size: 11.5px; color: var(--ink-3); margin: 0 0 14px; line-height: 1.55; }
+.shop-list { display: flex; flex-direction: column; gap: 11px; }
+.shop-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 15px 15px 14px; }
+.shop-top { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.shop-cat { font-size: 11.5px; font-weight: 600; color: var(--sage); background: var(--sage-soft); padding: 3px 9px; border-radius: 99px; }
+.shop-badge { font-size: 11px; font-weight: 700; color: #fff; background: var(--rose); padding: 3px 8px; border-radius: 99px; }
+.shop-name { font-family: "Hahmlet", serif; font-size: 17.5px; font-weight: 600; line-height: 1.38; margin: 0 0 4px; }
+.shop-feat { font-size: 13px; color: var(--ink-2); margin: 0 0 8px; line-height: 1.55; }
+.shop-meta { display: flex; flex-wrap: wrap; gap: 5px 12px; margin: 0 0 11px; }
+.shop-vol { font-size: 12px; color: var(--ink-2); }
+.shop-price { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--rose-ink); }
+.shop-live { font-size: 12px; color: var(--ink-3); }
+.shop-btn { margin-top: 2px; }
+.shop-foot { font-size: 12px; color: var(--ink-2); line-height: 1.65; margin: 8px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.shop-foot strong { color: var(--ink); }
 </style>
 </head>
 <body>
@@ -281,6 +317,8 @@ h2 { font-size: 22px; }
     <span class="step-ind" id="step-txt">01 / 05</span>
   </header>
   <div class="progress" aria-hidden="true"><div class="progress-bar" id="bar"></div></div>
+  <p class="ftc-top">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  <nav class="hub-nav" aria-label="인기템 바로가기"><a href="#shop-beauty">피부·시술 진정템 10</a><a href="#shop-winter">🔥 겨울 베스트 6</a></nav>
 
   <main id="quiz">
     <!-- Q1 -->
@@ -404,6 +442,143 @@ h2 { font-size: 22px; }
   <!-- RESULT -->
   <section class="screen" id="sr" aria-live="polite">
     <div id="res-body"></div>
+  </section>
+
+  <!-- SHOP HUB -->
+  <section class="shop" id="shop" aria-label="시가 추천 인기템">
+    <section class="shop-sec" id="shop-beauty">
+      <span class="shop-kicker">시가 추천 · 피부·시술 진정템</span>
+      <h2 class="shop-h">시술 후·겨울에<br>많이 찾는 진정·보습템 10</h2>
+      <p class="shop-sub">붉은기·열감·속건조·각질, 시기와 피부 타입에 맞춰 고른 10종이에요. 다 사지 말고 지금 내 피부에 필요한 것만 골라 보세요.</p>
+      <p class="shop-note">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <div class="shop-list">
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">크림 · 밤</span><span class="shop-badge">진정템 01</span></div>
+        <h4 class="shop-name">라로슈포제 시카플라스트</h4>
+        <p class="shop-feat">진정·붉은기에 밤 타입 1순위</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 100ml 기획 기준</span><span class="shop-price">참고가 · 약 3~4만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRUOahCJS8" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">크림 · 밤</span><span class="shop-badge">진정템 02</span></div>
+        <h4 class="shop-name">아벤느 시칼파트 플러스</h4>
+        <p class="shop-feat">붉은기·진정에 집중한 데일리 크림</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 40ml 기준</span><span class="shop-price">참고가 · 약 2~3만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRWVceuww0" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">크림</span><span class="shop-badge">진정템 03</span></div>
+        <h4 class="shop-name">피지오겔 DMT 페이셜 크림</h4>
+        <p class="shop-feat">향·색소 덜어낸 초순한 민감 보습</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 50ml 기준</span><span class="shop-price">참고가 · 약 2~3만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRWXT9TeCG" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">크림 · 장벽</span><span class="shop-badge">진정템 04</span></div>
+        <h4 class="shop-name">에스트라 아토베리어</h4>
+        <p class="shop-feat">속건조·장벽 세라마이드 데일리</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 80ml 기획 기준</span><span class="shop-price">참고가 · 약 3~4만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRUUo1yAnI" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">크림 · 탄력 집중</span><span class="shop-badge">진정템 05</span></div>
+        <h4 class="shop-name">리쥬란 턴오버 크림</h4>
+        <p class="shop-feat">1~2주 후 탄력·결에 집중 투자</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 용량·구성에 따라 변동</span><span class="shop-price">참고가 · 약 7만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRUZSrYrPo" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">수딩 크림 · 수분젤</span><span class="shop-badge">진정템 06</span></div>
+        <h4 class="shop-name">닥터지 레드 블레미쉬 수딩 크림</h4>
+        <p class="shop-feat">지성·수부지용 가벼운 수분젤 진정</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 70ml 기준</span><span class="shop-price">참고가 · 약 2만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRW601VF8K" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">세럼 · 앰플</span><span class="shop-badge">진정템 07</span></div>
+        <h4 class="shop-name">토리든 다이브인 세럼</h4>
+        <p class="shop-feat">저분자 히알루론산 워터리 수분 세럼</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 50ml 기준</span><span class="shop-price">참고가 · 약 2~3만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRW1SSOixo" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">앰플</span><span class="shop-badge">진정템 08</span></div>
+        <h4 class="shop-name">웰라쥬 리얼 히알루로닉 앰플</h4>
+        <p class="shop-feat">가성비 좋은 수분 충전 앰플</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 50ml 기준</span><span class="shop-price">참고가 · 약 1~2만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRW4g47MZM" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">선크림</span><span class="shop-badge">진정템 09</span></div>
+        <h4 class="shop-name">라운드랩 자작나무 수분 선크림</h4>
+        <p class="shop-feat">촉촉한 데일리 자외선 차단</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 50ml 기준</span><span class="shop-price">참고가 · 약 2만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRW9dqEhd6" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">클렌징 워터 · 세안</span><span class="shop-badge">진정템 10</span></div>
+        <h4 class="shop-name">바이오더마 센시비오 H2O</h4>
+        <p class="shop-feat">문지르지 않는 저자극 클렌징워터</p>
+        <div class="shop-meta"><span class="shop-vol">용량 · 500ml 기준</span><span class="shop-price">참고가 · 약 2~3만 원대</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jRXbqYIM8q" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      </div>
+      <p class="shop-foot">참고가는 쿠팡 쿠폰·기획 구성·시점에 따라 달라질 수 있어요. 버튼을 눌러 오늘 실제 가격을 확인하세요.</p>
+    </section>
+
+    <section class="shop-sec" id="shop-winter">
+      <span class="shop-kicker">🔥 요즘 제일 잘 팔리는 겨울 베스트</span>
+      <h2 class="shop-h">12월 말~1월,<br>쿠팡에서 많이 찾는 겨울 꿀템 6</h2>
+      <p class="shop-sub">가습기 · 워셔블 탄소매트 · 책상 밑 미니 온열기·발난로 · 극세사 담요·수면양말 · BLDC 헤어드라이기까지. 겨울에 없으면 불편한 실생활 아이템만 모았어요.</p>
+      <p class="shop-note">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <div class="shop-list">
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">가습기</span><span class="shop-badge">겨울 베스트 01</span></div>
+        <h4 class="shop-name">케리프 이지핸들 MAX 10L 가열 복합식 가습기</h4>
+        <p class="shop-feat">10L 대용량 · 가열 복합식 · UV 살균 · 통세척 · 터치식 · 자동 전원 차단</p>
+        <div class="shop-meta"><span class="shop-vol">10L · 쿠팡 상품평 2,388개 (12/30 확인)</span><span class="shop-live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jUhgGCTroa" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">전기요 · 탄소매트</span><span class="shop-badge">겨울 베스트 02</span></div>
+        <h4 class="shop-name">일신한일의료기 워셔블 탄소매트 전기요</h4>
+        <p class="shop-feat">카본 열선 · 에어퀄팅 · 물세탁 가능한 워셔블 전기요 (퀸 토퍼 150×200cm 등 옵션)</p>
+        <div class="shop-meta"><span class="shop-vol">워셔블 · 카본 전기매트</span><span class="shop-live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jUhjI1q1S1" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">미니 온열기 · 발난로</span><span class="shop-badge">겨울 베스트 03</span></div>
+        <h4 class="shop-name">루니스 4면 파티션 히팅패드 발난로</h4>
+        <p class="shop-feat">4면 파티션 히팅패드 · 무릎담요 겸용 · 책상 밑·사무실 온열기</p>
+        <div class="shop-meta"><span class="shop-vol">4면 발열 · 라이트 그레이</span><span class="shop-live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jUhm0XYDHo" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">미니 온열기 · 발난로</span><span class="shop-badge">겨울 베스트 04</span></div>
+        <h4 class="shop-name">신일 2단 석영관히터 SEH-SY800CP</h4>
+        <p class="shop-feat">2단 석영관 히터 · 아이보리 · 로켓배송</p>
+        <div class="shop-meta"><span class="shop-vol">2단 석영관 · 아이보리</span><span class="shop-live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jUhp3AZLPw" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">침구 · 수면 꿀템</span><span class="shop-badge">겨울 베스트 05</span></div>
+        <h4 class="shop-name">극세사 겨울 담요 · 기모 수면양말 세트</h4>
+        <p class="shop-feat">극세사 담요와 기모 수면양말 세트 구성 · 색상·옵션은 쿠팡에서 확인</p>
+        <div class="shop-meta"><span class="shop-vol">담요 + 수면양말 세트</span><span class="shop-live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jUhvgJTmDc" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      <article class="shop-card">
+        <div class="shop-top"><span class="shop-cat">헤어 · 드라이기</span><span class="shop-badge">겨울 베스트 06</span></div>
+        <h4 class="shop-name">신일 프리미엄 고출력 BLDC 헤어 드라이기 SHD 2516W</h4>
+        <p class="shop-feat">고출력 BLDC 모터 · 화이트 · 로켓배송</p>
+        <div class="shop-meta"><span class="shop-vol">BLDC · 2516W · 화이트</span><span class="shop-live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
+        <a class="cta sm shop-btn" href="https://link.coupang.com/a/jUhzBabeNM" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
+      </article>
+      </div>
+      <p class="shop-foot">가격·옵션·재고는 실시간으로 바뀌어요. <strong>버튼을 눌러 쿠팡에서 오늘 가격과 옵션을 확인</strong>하세요.</p>
+    </section>
+
+    <p class="ftc">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>※ 본 페이지의 제품 정보는 일반적인 화장품·생활용품 안내이며, 의학적 진단·치료·처방을 대신하지 않습니다. 붉은기·통증·부기가 심해지면 시술 병원에 문의하세요.</p>
   </section>
 </div>
 
