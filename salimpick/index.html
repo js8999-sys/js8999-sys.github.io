@@ -4,216 +4,344 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>salim.pick_ · 살림픽 오늘의 꿀템 — 겨울 살림템 6</title>
-<meta name="description" content="가습기·워셔블 탄소매트·책상 밑 미니 온열기·발난로·극세사 담요·수면양말·BLDC 헤어드라이기까지. 12월 말~1월 쿠팡에서 많이 찾는 겨울 살림템 6종을 한곳에 모았습니다. 가격·옵션은 쿠팡에서 실시간 확인.">
+<title>salim.pick_ · 살림픽 — 겨울 집을 바꾸는 작은 살림 6</title>
+<meta name="description" content="30초 릴스와 사진으로 먼저 보는 겨울 살림 6 — 10L 가열 복합식 가습기, 워셔블 탄소매트, 4면 히팅패드 발난로, 2단 석영관 히터, 극세사 담요·수면양말 세트, BLDC 헤어드라이기. 가격·옵션은 쿠팡에서 확인.">
 <link rel="canonical" href="https://js8999-sys.github.io/salimpick/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%23ff6a1a'/%3E%3Cpath%20d='M18%2045V19h9.5l4.5%2012%204.5-12H46v26h-7V31l-4%2010h-6l-4-10v14z'%20fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f6f2ea">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="salim.pick_">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="salim.pick_ · 살림픽 오늘의 꿀템 — 겨울 살림템 6">
-<meta property="og:description" content="12월 말~1월, 쿠팡에서 많이 찾는 겨울 살림템 6종. 가격·옵션은 쿠팡에서 실시간 확인하세요.">
+<meta property="og:title" content="salim.pick_ · 살림픽 — 겨울 집을 바꾸는 작은 살림 6">
+<meta property="og:description" content="사진과 30초 릴스로 먼저 보는 겨울 살림 6. 가습기부터 수면양말, 헤어드라이기까지.">
 <meta property="og:url" content="https://js8999-sys.github.io/salimpick/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="salim.pick_ · 살림픽 오늘의 꿀템">
-<meta name="twitter:description" content="12월 말~1월, 쿠팡에서 많이 찾는 겨울 살림템 6종.">
+<meta property="og:image" content="https://js8999-sys.github.io/salimpick/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="창가 테이블 위에서 미스트가 피어오르는 화이트 대용량 가습기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="salim.pick_ · 살림픽 — 겨울 집을 바꾸는 작은 살림 6">
+<meta name="twitter:description" content="사진과 30초 릴스로 먼저 보는 겨울 살림 6.">
+<meta name="twitter:image" content="https://js8999-sys.github.io/salimpick/img/og-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /*
-  salim.pick_ · 살림픽 오늘의 꿀템
-  White (#ffffff) · Warm gray (#f5f3ef / #ece8e1) · Orange point (#ff6a1a)
-  Pretendard (body) · system fallback
+  salim.pick_ · 살림픽 — 겨울 살림 매거진
+  종이(#f6f2ea) · 먹(#1f1d1a) · 클레이(#b05f37) 포인트
+  본문 Pretendard, 시스템 글꼴 대체
 */
 :root{
-  --bg:#f5f3ef;
-  --card:#ffffff;
-  --ink:#1d1c1a;
-  --ink-2:#5d5a55;
-  --ink-3:#8a857d;
-  --line:rgba(29,28,26,.10);
-  --orange:#ff6a1a;
-  --orange-deep:#d94f05;
-  --orange-soft:#fff1e8;
-  --gray-soft:#efebe5;
-  --radius:18px;
+  --paper:#f6f2ea;
+  --card:#fffdf9;
+  --ink:#1f1d1a;
+  --ink-2:#5c574e;
+  --ink-3:#8d877c;
+  --line:rgba(31,29,26,.11);
+  --clay:#a8542d;
+  --clay-deep:#8a4423;
+  --clay-soft:#f4e4d6;
+  --stone:#f1ece2;
+  --radius:22px;
   --safe-b:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);
   font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
-  line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%}
+  line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;word-break:keep-all}
+img,video{max-width:100%}
 a{color:inherit}
-.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
 
-/* 공정위 고지 — 상단 */
-.ftc-top{position:sticky;top:0;z-index:30;margin:0;padding:9px 18px;
-  background:#fff7f2;border-bottom:1px solid var(--line);
-  color:var(--ink-2);font-size:11.5px;line-height:1.45;text-align:center;letter-spacing:-.01em}
+/* 공정위 고지 — 상단 고정 */
+.ftc-bar{position:sticky;top:0;z-index:30;margin:0;padding:9px 16px;
+  background:rgba(246,242,234,.94);border-bottom:1px solid var(--line);
+  color:var(--ink-2);font-size:11px;line-height:1.45;text-align:center;letter-spacing:-.01em;
+  -webkit-backdrop-filter:saturate(1.1) blur(8px);backdrop-filter:saturate(1.1) blur(8px)}
 
-/* 헤더 */
-header{padding:26px 0 6px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--orange);color:#fff;
-  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;letter-spacing:-.04em;
-  box-shadow:0 4px 12px rgba(255,106,26,.28)}
-.brand-name{font-size:20px;font-weight:800;letter-spacing:-.03em}
-.brand-name span{color:var(--orange)}
-.brand-sub{font-size:12px;color:var(--ink-3);letter-spacing:.02em;margin-top:1px}
+/* 머리글 */
+.site-head{padding:20px 0 4px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand-id{display:flex;align-items:center;gap:10px}
+.brand-mark{width:36px;height:36px;border-radius:11px;background:var(--ink);color:var(--paper);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;letter-spacing:-.03em;position:relative}
+.brand-mark i{position:absolute;right:5px;bottom:6px;width:5px;height:5px;border-radius:50%;background:#c9754a}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.brand-name span{color:var(--clay)}
+.brand-sub{font-size:11px;color:var(--ink-3);letter-spacing:.04em;margin-top:2px}
+.head-tag{font-size:10.5px;letter-spacing:.16em;color:var(--ink-3);font-weight:700;white-space:nowrap}
 
 /* 히어로 */
-.hero{padding:22px 0 8px}
-.kicker{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;
-  padding:6px 11px;border-radius:999px;background:var(--orange-soft);color:var(--orange-deep);
-  font-size:12px;font-weight:700;letter-spacing:-.01em}
-.hero h1{margin:0 0 12px;font-size:30px;line-height:1.28;letter-spacing:-.04em;font-weight:800}
-.hero h1 em{font-style:normal;color:var(--orange)}
-.hero p{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.65;letter-spacing:-.01em}
-.hero-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.hero-chip{padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;
-  font-size:12px;color:var(--ink-2);font-weight:600}
+.hero{padding:26px 0 0}
+.eyebrow{display:block;margin:0 0 10px;font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--clay);text-transform:uppercase}
+.hero h1{margin:0 0 12px;font-size:29px;line-height:1.3;letter-spacing:-.045em;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%,#efd3bf 64%);padding:0 2px}
+.lede{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.68;letter-spacing:-.01em}
 
-/* 안내 스트립 */
-.notice{margin:20px 0 6px;display:flex;gap:10px;align-items:flex-start;
-  padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);
-  font-size:12.5px;color:var(--ink-2);line-height:1.55}
-.notice b{color:var(--ink)}
-.notice .dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-top:6px}
+/* 릴스 프리뷰 */
+.reel{margin:24px auto 0;text-align:center}
+.reel-frame{position:relative;width:min(66vw,272px);margin:0 auto;border-radius:26px;overflow:hidden;
+  background:#15130f;box-shadow:0 20px 44px rgba(31,29,26,.22),0 2px 6px rgba(31,29,26,.12);
+  border:1px solid rgba(31,29,26,.14);aspect-ratio:9/16}
+.reel-frame video{display:block;width:100%;height:100%;object-fit:cover;background:#15130f}
+.reel figcaption{margin:12px 0 0;font-size:12px;color:var(--ink-3);letter-spacing:.01em}
+.reel figcaption b{color:var(--ink-2);font-weight:700}
 
-/* 상품 리스트 */
-.list{display:flex;flex-direction:column;gap:14px;padding:8px 0 4px}
-.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  padding:18px 16px 16px;box-shadow:0 2px 10px rgba(29,28,26,.04)}
+/* 섹션 머리 */
+.sec-head{padding:0 0 4px}
+.sec-head h2{margin:0 0 8px;font-size:22px;line-height:1.35;letter-spacing:-.035em;font-weight:800}
+.sec-head p{margin:0;color:var(--ink-2);font-size:13px;line-height:1.65}
+.sec-head p b{color:var(--ink);font-weight:700}
+.rule{height:1px;background:var(--line);margin:20px 0 0;border:0}
+
+/* 에디트 목록 */
+.edit{padding-top:40px}
+.list{display:flex;flex-direction:column;gap:30px;padding:24px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 14px rgba(31,29,26,.05)}
+.shot{position:relative;margin:0;aspect-ratio:4/3;background:var(--stone);overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot .tag{position:absolute;right:10px;bottom:10px;margin:0;padding:3px 8px;border-radius:999px;
+  background:rgba(20,18,15,.42);color:rgba(255,252,246,.92);font-size:10.5px;letter-spacing:.02em;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.card-body{padding:18px 18px 20px}
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
-.cat{font-size:11.5px;font-weight:700;color:var(--orange-deep);background:var(--orange-soft);
-  padding:4px 9px;border-radius:999px;letter-spacing:-.01em}
-.num{font-size:12px;font-weight:800;color:var(--ink-3);letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.card h2{margin:0 0 8px;font-size:18px;line-height:1.4;letter-spacing:-.025em;font-weight:800}
-.feat{margin:0 0 12px;font-size:13.5px;color:var(--ink-2);line-height:1.6;letter-spacing:-.01em}
-.meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-.meta span{font-size:11.5px;color:var(--ink-3);background:var(--gray-soft);
-  padding:4px 8px;border-radius:8px;letter-spacing:-.01em}
-.meta .live{color:var(--orange-deep);background:var(--orange-soft);font-weight:600}
-.btn{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;
-  padding:13px 14px;border-radius:13px;background:var(--orange);color:#fff;text-decoration:none;
-  font-size:14.5px;font-weight:800;letter-spacing:-.015em;
-  box-shadow:0 6px 16px rgba(255,106,26,.24);transition:background .15s ease,transform .1s ease}
-.btn:active{transform:scale(.985);background:var(--orange-deep)}
-.card-best .btn{background:linear-gradient(90deg,#ff6a1a,#ff8a3d)}
+.cat{font-size:11px;font-weight:700;color:var(--clay-deep);background:var(--clay-soft);
+  padding:4px 10px;border-radius:999px;letter-spacing:-.01em}
+.num{font-size:11.5px;font-weight:800;color:var(--ink-3);letter-spacing:.16em;font-variant-numeric:tabular-nums}
+.card h3{margin:0 0 10px;font-size:19px;line-height:1.4;letter-spacing:-.03em;font-weight:800}
+.one{margin:0 0 16px;padding-left:12px;border-left:2px solid var(--clay);font-size:14.5px;color:#2c2924;line-height:1.66;letter-spacing:-.015em}
+.notes{margin:0 0 14px}
+.notes div{margin:0 0 11px}
+.notes dt{margin:0 0 2px;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--clay-deep)}
+.notes dd{margin:0;font-size:13.5px;line-height:1.68;color:var(--ink-2);letter-spacing:-.01em}
+.specs{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0}
+.specs li{font-size:11.5px;color:#6b655b;background:var(--stone);padding:5px 9px;border-radius:8px;letter-spacing:-.01em}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+  padding:15px 16px;border-radius:14px;background:var(--ink);color:#f8f4ec;text-decoration:none;
+  font-size:14.5px;font-weight:700;letter-spacing:-.01em;
+  box-shadow:0 8px 20px rgba(31,29,26,.16);transition:background .18s ease,transform .1s ease}
+.btn .arrow{font-size:15px;line-height:1;transform:translateY(-1px)}
+.btn:hover{background:#35312b}
+.btn:active{transform:scale(.985);background:#0f0e0c}
 
-/* 푸터 */
-.foot-note{margin:18px 0 8px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);
-  font-size:12.5px;color:var(--ink-2);line-height:1.65}
+/* 마스코트 */
+.mascot{margin:44px 0 0;padding:26px 16px 22px;border-radius:26px;background:#efe5d6;border:1px solid rgba(31,29,26,.08)}
+.mascot .sec-head{padding:0 4px}
+.mascot .sec-head h2{font-size:20px}
+.mascot-lede{margin:0 0 16px;padding:0 4px;color:var(--ink-2);font-size:13.5px;line-height:1.7}
+.sticker-row{display:flex;gap:10px;margin:0 -16px;padding:2px 16px 8px;overflow-x:auto;
+  scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.sticker-row::-webkit-scrollbar{display:none}
+.sticker-row{scrollbar-width:none}
+.sticker-row figure{flex:0 0 42%;min-width:132px;margin:0;padding:8px 8px 4px;background:#fffdf9;
+  border:1px solid rgba(31,29,26,.07);border-radius:18px;scroll-snap-align:start;text-align:center}
+.sticker-row img{display:block;width:100%;height:auto;aspect-ratio:370/320}
+.mascot-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 4px 0;font-size:12.5px;color:var(--ink-2)}
+.pill{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--ink);color:#f8f4ec;
+  font-size:11px;font-weight:700;letter-spacing:-.01em}
+
+/* 닫는 글 */
+.foot-note{margin:34px 0 14px;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);
+  font-size:12.5px;color:var(--ink-2);line-height:1.7}
 .foot-note strong{color:var(--ink)}
-.ftc{margin:0 0 26px;padding:0 4px;color:var(--ink-3);font-size:11.5px;line-height:1.65;letter-spacing:-.01em}
-footer{padding:0 0 calc(26px + var(--safe-b));text-align:center;color:var(--ink-3);font-size:11.5px}
+.ftc{margin:0 0 22px;padding:0 4px;color:var(--ink-3);font-size:11.5px;line-height:1.7;letter-spacing:-.01em}
+footer{padding:0 0 calc(28px + var(--safe-b));text-align:center;color:var(--ink-3);font-size:11.5px}
 footer .brand-line{font-weight:800;color:var(--ink-2);font-size:13px;letter-spacing:-.02em;margin-bottom:4px}
 
 @media (min-width:640px){
-  .hero h1{font-size:36px}
-  .list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .card{display:flex;flex-direction:column}
-  .card .btn{margin-top:auto}
+  .wrap{padding:0 28px}
+  .hero h1{font-size:38px}
+  .lede{font-size:15px}
+  .reel-frame{width:288px}
+  .list{gap:34px}
+  .card-body{padding:22px 24px 24px}
+  .card h3{font-size:21px}
+  .sticker-row{display:grid;grid-template-columns:repeat(4,1fr);overflow-x:visible;margin:0;padding:2px 4px 4px}
+  .sticker-row figure{min-width:0}
+  .mascot{padding:28px 22px 22px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<p class="ftc-top">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p class="ftc-bar">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 
 <div class="wrap">
-  <header>
+  <header class="site-head">
     <div class="brand">
-      <div class="brand-mark" aria-hidden="true">s</div>
-      <div>
-        <div class="brand-name">salim<span>.</span>pick<span>_</span></div>
-        <div class="brand-sub">살림픽 · 오늘의 꿀템</div>
+      <div class="brand-id">
+        <div class="brand-mark" aria-hidden="true">s<i></i></div>
+        <div>
+          <div class="brand-name">salim<span>.</span>pick<span>_</span></div>
+          <div class="brand-sub">살림픽 · 오늘의 살림</div>
+        </div>
       </div>
+      <span class="head-tag" aria-hidden="true">DEC 2026</span>
     </div>
   </header>
 
-  <section class="hero">
-    <p class="kicker">❄️ 12월 말 ~ 1월 겨울 살림템</p>
-    <h1>겨울에 없으면 불편한<br><em>실생활 꿀템 6</em> 모음</h1>
-    <p>가습기 · 워셔블 탄소매트 · 책상 밑 미니 온열기 · 발난로 · 극세사 담요와 수면양말 · BLDC 헤어드라이기까지. 매일 쓰는 살림 아이템만 골라 담았어요.</p>
-    <div class="hero-chips">
-      <span class="hero-chip">#가습기</span>
-      <span class="hero-chip">#탄소매트</span>
-      <span class="hero-chip">#발난로</span>
-      <span class="hero-chip">#온열기</span>
-      <span class="hero-chip">#담요</span>
-      <span class="hero-chip">#헤어드라이기</span>
+  <section class="hero" aria-labelledby="hero-title">
+    <span class="eyebrow">Winter Home Edit · 2026.12</span>
+    <h1 id="hero-title">겨울 집, 따뜻함을<br>바꾸는 <em>작은 살림 6</em></h1>
+    <p class="lede">매일 쓰는 살림템만 골라 담았어요. 사진과 30초 릴스로 먼저 살펴보고, 마음에 드는 것만 가격을 확인하세요.</p>
+
+    <figure class="reel">
+      <div class="reel-frame">
+        <video src="media/winter-short.mp4" poster="media/winter-short-poster.webp"
+               width="720" height="1280" autoplay muted loop playsinline controls
+               preload="auto" aria-label="겨울 꿀템 TOP 3 · 30초 릴스 미리보기"></video>
+      </div>
+      <figcaption><b>30초 릴스</b> · 겨울 꿀템 TOP 3 미리보기</figcaption>
+    </figure>
+  </section>
+
+  <hr class="rule">
+
+  <section class="edit" id="items" aria-labelledby="edit-title">
+    <div class="sec-head">
+      <span class="eyebrow">The Edit</span>
+      <h2 id="edit-title">이번 주의 살림템 6</h2>
+      <p>가격·옵션·재고는 수시로 바뀌어요. 사진은 분위기를 담은 <b>연출 이미지</b>로, 실제 모델·색상·구성과 다를 수 있어요.</p>
+    </div>
+
+    <div class="list">
+
+      <article class="card" id="item-01">
+        <figure class="shot">
+          <img src="img/card-01-humidifier.webp" width="960" height="720" alt="창가 원목 테이블 위에서 미스트가 피어오르는 화이트 대용량 가습기" loading="eager" decoding="async">
+          <figcaption class="tag">연출 이미지</figcaption>
+        </figure>
+        <div class="card-body">
+          <div class="card-top"><span class="cat">가습기 · 대용량</span><span class="num">01</span></div>
+          <h3>케리프 이지핸들 MAX 10L 가열 복합식 가습기</h3>
+          <p class="one">물통째 씻을 수 있는 10L 가열 복합식 — 밤새 켜 두는 겨울 침실용으로 무난한 대용량.</p>
+          <dl class="notes">
+            <div><dt>이런 집에 추천</dt><dd>침실이 넓거나, 건조한 밤마다 목이 불편한 집. 물통을 자주 채우기 귀찮은 집.</dd></div>
+            <div><dt>체크할 점</dt><dd>10L 물통은 물을 채우면 무거우니 통세척 방식과 물통 무게를 확인하세요. 가열식이라 가습 면적(평수)과 전력 소모도 함께 보면 좋아요.</dd></div>
+          </dl>
+          <ul class="specs"><li>10L · 가열 복합식</li><li>통세척 · UV 살균</li><li>터치식 · 자동 전원 차단</li></ul>
+          <a class="btn" href="https://link.coupang.com/a/jUhgGCTroa" target="_blank" rel="sponsored nofollow noopener"><span>제품 정보 · 가격 보기</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" id="item-02">
+        <figure class="shot">
+          <img src="img/card-02-electric-mat.webp" width="960" height="720" alt="린넨 커튼이 있는 침실 침대 위 워셔블 탄소매트 전기요와 초록 니트 담요" loading="lazy" decoding="async">
+          <figcaption class="tag">연출 이미지</figcaption>
+        </figure>
+        <div class="card-body">
+          <div class="card-top"><span class="cat">전기요 · 탄소매트</span><span class="num">02</span></div>
+          <h3>일신한일의료기 워셔블 탄소매트 전기요</h3>
+          <p class="one">카본 열선에 에어퀄팅까지 더한 전기요 — 집에서 물세탁이 된다는 게 가장 큰 차이예요.</p>
+          <dl class="notes">
+            <div><dt>이런 집에 추천</dt><dd>전기요를 매년 꺼내기 꺼림칙했던 집. 침대 매트리스 위에 깔아 쓰는 퀸 토퍼형을 찾는 집.</dd></div>
+            <div><dt>체크할 점</dt><dd>물세탁 가능 범위(세탁기·손세탁)와 컨트롤러 분리 방법을 상품 페이지에서 확인하세요. 침대 크기에 맞는 옵션(퀸 토퍼 150×200cm 등)과 온도 단계·타이머 여부도 챙겨 보세요.</dd></div>
+          </dl>
+          <ul class="specs"><li>카본 열선 · 에어퀄팅</li><li>워셔블</li><li>퀸 토퍼 150×200cm 등 옵션</li></ul>
+          <a class="btn" href="https://link.coupang.com/a/jUhjI1q1S1" target="_blank" rel="sponsored nofollow noopener"><span>제품 정보 · 가격 보기</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" id="item-03">
+        <figure class="shot">
+          <img src="img/card-03-heating-pad.webp" width="960" height="720" alt="원목 책상 아래 4면 파티션 히팅패드에 발을 넣고 앉은 모습" loading="lazy" decoding="async">
+          <figcaption class="tag">연출 이미지</figcaption>
+        </figure>
+        <div class="card-body">
+          <div class="card-top"><span class="cat">책상 밑 미니 온열기 · 발난로 ①</span><span class="num">03</span></div>
+          <h3>루니스 4면 파티션 히팅패드 발난로</h3>
+          <p class="one">발만 덥히는 온열기 대신 4면을 둘러싼 히팅패드 — 앉아 있는 동안 무릎까지 데워 주는 구조예요.</p>
+          <dl class="notes">
+            <div><dt>이런 집에 추천</dt><dd>재택 책상 밑, 사무실 자리처럼 하루 종일 앉아 있는 곳이 늘 서늘한 집.</dd></div>
+            <div><dt>체크할 점</dt><dd>무릎담요로도 쓸 수 있게 접히는 형태인지, 바닥에서 잘 미끄러지지 않는지 확인하세요. 전원선 길이와 책상 다리 사이 폭도 미리 재 보면 좋아요.</dd></div>
+          </dl>
+          <ul class="specs"><li>4면 파티션</li><li>라이트 그레이</li><li>무릎담요 겸용</li></ul>
+          <a class="btn" href="https://link.coupang.com/a/jUhm0XYDHo" target="_blank" rel="sponsored nofollow noopener"><span>제품 정보 · 가격 보기</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" id="item-04">
+        <figure class="shot">
+          <img src="img/card-04-quartz-heater.webp" width="960" height="720" alt="거실 창가 원목 바닥에 놓인 아이보리 2단 석영관 히터" loading="lazy" decoding="async">
+          <figcaption class="tag">연출 이미지</figcaption>
+        </figure>
+        <div class="card-body">
+          <div class="card-top"><span class="cat">책상 밑 미니 온열기 · 발난로 ②</span><span class="num">04</span></div>
+          <h3>신일 2단 석영관히터 SEH-SY800CP</h3>
+          <p class="one">불빛이 보이는 2단 석영관 히터 — 작은 발난로 대신, 아이보리 컬러로 거실 모서리에 자연스럽게 놓이는 히터.</p>
+          <dl class="notes">
+            <div><dt>이런 집에 추천</dt><dd>책상 밑이나 거실 한쪽처럼 앉아 있는 자리만 콕 집어 데우고 싶은 집.</dd></div>
+            <div><dt>체크할 점</dt><dd>석영관 히터는 앞면이 뜨거우니 아이·반려동물 손이 닿지 않는 자리에 두세요. 본체 폭과 전원선 길이가 놓을 자리에 맞는지도 확인하세요.</dd></div>
+          </dl>
+          <ul class="specs"><li>2단 석영관</li><li>아이보리</li><li>로켓배송</li></ul>
+          <a class="btn" href="https://link.coupang.com/a/jUhp3AZLPw" target="_blank" rel="sponsored nofollow noopener"><span>제품 정보 · 가격 보기</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" id="item-05">
+        <figure class="shot">
+          <img src="img/card-05-blanket-socks.webp" width="960" height="720" alt="침대 위에 놓인 극세사 담요와 기모 수면양말" loading="lazy" decoding="async">
+          <figcaption class="tag">연출 이미지</figcaption>
+        </figure>
+        <div class="card-body">
+          <div class="card-top"><span class="cat">침구 · 수면 꿀템</span><span class="num">05</span></div>
+          <h3>극세사 겨울 담요 · 기모 수면양말 세트</h3>
+          <p class="one">극세사 담요와 기모 수면양말을 한 세트로 — 겨울밤 발끝까지 감싸는 조합이에요.</p>
+          <dl class="notes">
+            <div><dt>이런 집에 추천</dt><dd>이불이 차가워 잠자리에 들기 어려운 집. 수면양말이 금방 해지거나 짝을 잃어버리는 집.</dd></div>
+            <div><dt>체크할 점</dt><dd>세트 구성(담요 1장 + 양말 1켤레 등 수량)과 색상·옵션은 상품 페이지에서 확인하세요. 담요 크기와 양말 사이즈 표기도 함께 보면 좋아요.</dd></div>
+          </dl>
+          <ul class="specs"><li>담요 + 수면양말 세트</li><li>극세사 · 기모</li><li>색상·옵션은 상품 페이지 참고</li></ul>
+          <a class="btn" href="https://link.coupang.com/a/jUhvgJTmDc" target="_blank" rel="sponsored nofollow noopener"><span>제품 정보 · 가격 보기</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card" id="item-06">
+        <figure class="shot">
+          <img src="img/card-06-dryer.webp" width="960" height="720" alt="원목 트레이 위에 놓인 화이트 BLDC 헤어드라이기와 접은 타월" loading="lazy" decoding="async">
+          <figcaption class="tag">연출 이미지</figcaption>
+        </figure>
+        <div class="card-body">
+          <div class="card-top"><span class="cat">가성비 고속 헤어드라이기</span><span class="num">06</span></div>
+          <h3>신일 프리미엄 고출력 BLDC 헤어 드라이기 SHD 2516W</h3>
+          <p class="one">고출력 BLDC 모터를 단 화이트 드라이기 — 매일 머리 말리는 시간이 긴 집에 무난한 선택이에요.</p>
+          <dl class="notes">
+            <div><dt>이런 집에 추천</dt><dd>머리숱이 많거나 길어서 말리는 데 시간이 오래 걸리는 집. 흰색 세면대·욕실에 어울리는 드라이기를 찾는 집.</dd></div>
+            <div><dt>체크할 점</dt><dd>BLDC 모터·고출력 표기와 함께 무게, 접이식 여부, 부속 노즐 구성을 확인하세요. 전원선 길이도 세면대 위치에 따라 챙겨 보면 좋아요.</dd></div>
+          </dl>
+          <ul class="specs"><li>BLDC 모터</li><li>화이트</li><li>로켓배송</li></ul>
+          <a class="btn" href="https://link.coupang.com/a/jUhzBabeNM" target="_blank" rel="sponsored nofollow noopener"><span>제품 정보 · 가격 보기</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
     </div>
   </section>
 
-  <div class="notice">
-    <span class="dot" aria-hidden="true"></span>
-    <div><b>가격·옵션·재고는 실시간으로 바뀌어요.</b> 이 페이지에는 가격을 적지 않았으니, 버튼을 눌러 쿠팡에서 오늘 가격과 옵션을 바로 확인하세요.</div>
-  </div>
+  <section class="mascot" aria-labelledby="mascot-title">
+    <div class="sec-head">
+      <span class="eyebrow">Mascot</span>
+      <h2 id="mascot-title">살림픽의 단호박 마스코트, 욤찌햄</h2>
+    </div>
+    <p class="mascot-lede">긴 생머리에 베이지 꽈배기 가디건을 입은 골든햄스터, 욤찌햄이에요. 쇼핑 앞에서는 누구보다 냉정하게 팩트로 칼컷하지요. 살림픽의 살림 이야기도 욤찌햄이 함께합니다.</p>
+    <div class="sticker-row">
+      <figure><img src="img/yomjjiham-01.webp" width="370" height="320" alt="돋보기를 들고 한쪽 눈을 찡긋하는 욤찌햄 — 최저가만 줘" loading="lazy" decoding="async"></figure>
+      <figure><img src="img/yomjjiham-09.webp" width="370" height="320" alt="양손에 카드를 부챗살처럼 들고 미소 짓는 욤찌햄 — 다 해 전부" loading="lazy" decoding="async"></figure>
+      <figure><img src="img/yomjjiham-14.webp" width="370" height="320" alt="현관문 앞에서 가위를 들고 기다리는 욤찌햄 — 문 앞 대기중" loading="lazy" decoding="async"></figure>
+      <figure><img src="img/yomjjiham-22.webp" width="370" height="320" alt="쇼핑백 옆에서 커피를 든 욤찌햄 — 잘 샀다 ㅋ" loading="lazy" decoding="async"></figure>
+    </div>
+    <p class="mascot-foot"><span class="pill">OGQ마켓 출시 준비 중</span>스티커처럼 반가운 소식도 곧 전해 드릴게요.</p>
+  </section>
 
-  <div class="list" id="items">
-
-    <article class="card card-best">
-      <div class="card-top"><span class="cat">가습기 · 대용량</span><span class="num">01</span></div>
-      <h2>케리프 이지핸들 MAX 10L 가열 복합식 가습기</h2>
-      <p class="feat">10L 대용량 · 가열 복합식 · UV 살균 · 통세척 · 터치식 · 자동 전원 차단</p>
-      <div class="meta"><span>10L · 가열 복합식</span><span>통세척 · UV 살균</span><span class="live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jUhgGCTroa" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-top"><span class="cat">전기요 · 탄소매트</span><span class="num">02</span></div>
-      <h2>일신한일의료기 워셔블 탄소매트 전기요</h2>
-      <p class="feat">카본 열선 · 에어퀄팅 · 물세탁 가능한 워셔블 전기요 (퀸 토퍼 150×200cm 등 옵션)</p>
-      <div class="meta"><span>워셔블 · 카본 전기매트</span><span>퀸 토퍼 150×200cm 등</span><span class="live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jUhjI1q1S1" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-top"><span class="cat">책상 밑 미니 온열기 · 발난로 ①</span><span class="num">03</span></div>
-      <h2>루니스 4면 파티션 히팅패드 발난로</h2>
-      <p class="feat">4면 파티션 히팅패드 · 무릎담요 겸용 · 책상 밑·사무실 온열기</p>
-      <div class="meta"><span>4면 발열 · 라이트 그레이</span><span>무릎담요 겸용</span><span class="live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jUhm0XYDHo" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-top"><span class="cat">책상 밑 미니 온열기 · 발난로 ②</span><span class="num">04</span></div>
-      <h2>신일 2단 석영관히터 SEH-SY800CP</h2>
-      <p class="feat">2단 석영관 히터 · 아이보리 · 로켓배송</p>
-      <div class="meta"><span>2단 석영관 · 아이보리</span><span>로켓배송</span><span class="live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jUhp3AZLPw" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-top"><span class="cat">침구 · 수면 꿀템</span><span class="num">05</span></div>
-      <h2>극세사 겨울 담요 · 기모 수면양말 세트</h2>
-      <p class="feat">극세사 담요와 기모 수면양말 세트 구성 · 색상·옵션은 쿠팡에서 확인</p>
-      <div class="meta"><span>담요 + 수면양말 세트</span><span>극세사 · 기모</span><span class="live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jUhvgJTmDc" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-top"><span class="cat">가성비 고속 헤어드라이기</span><span class="num">06</span></div>
-      <h2>신일 프리미엄 고출력 BLDC 헤어 드라이기 SHD 2516W</h2>
-      <p class="feat">고출력 BLDC 모터 · 화이트 · 로켓배송</p>
-      <div class="meta"><span>BLDC · 2516W · 화이트</span><span>로켓배송</span><span class="live">가격·옵션은 쿠팡에서 실시간 확인</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jUhzBabeNM" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 최저가 확인 →</a>
-    </article>
-
-  </div>
-
-  <p class="foot-note">가격·옵션·재고는 실시간으로 바뀌어요. <strong>버튼을 눌러 쿠팡에서 오늘 가격과 옵션을 확인</strong>하세요.</p>
+  <p class="foot-note">가격·옵션·재고는 실시간으로 바뀌어요. 마음에 드는 제품은 <strong>제품 정보 · 가격 보기</strong> 버튼을 눌러 쿠팡에서 오늘 가격과 옵션을 확인하세요.</p>
 
   <p class="ftc">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>※ 상품 정보와 옵션은 쿠팡 상품 페이지를 기준으로 합니다.</p>
 
   <footer>
-    <div class="brand-line">salim.pick_ · 살림픽 오늘의 꿀템</div>
+    <div class="brand-line">salim.pick_ · 살림픽 오늘의 살림</div>
     <div>매일 쓰는 살림템만 골라 담습니다.</div>
   </footer>
 </div>
