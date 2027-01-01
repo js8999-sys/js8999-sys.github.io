@@ -112,22 +112,67 @@ select:focus{outline:3px solid rgba(34,58,94,.35);outline-offset:1px;border-colo
 .rcard ul{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:10px}
 .rcard li{display:flex;gap:12px;font-size:20px;line-height:1.6}
 .rcard li .num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--red);color:#FFF8EC;font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
-.again{display:flex;justify-content:center;margin:6px 0 0}
+.reset{display:flex;justify-content:center;margin:6px 0 0}
 .linkbtn{background:none;border:0;color:var(--navy);font-family:inherit;font-size:19px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:14px 10px;min-height:56px}
 
-/* ---------- share & detail ---------- */
+/* ---------- 결제 확인 초록 배너 ---------- */
+.wonbanner{display:flex;gap:12px;align-items:flex-start;margin:0 0 16px;padding:18px 18px;border-radius:18px;background:#EAF5EC;border:2px solid #7FB58A;color:#1F5B33;font-size:20px;line-height:1.55;font-weight:600}
+.wonbanner[hidden]{display:none}
+.wonbanner b{font-weight:800}
+.wonbanner .wb-ico{flex:0 0 34px;height:34px;border-radius:50%;background:#2E7D4F;color:#fff;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+
+/* ---------- 큰 결제 카드 ---------- */
+.paycard{margin:20px 0 6px;padding:26px 20px 24px;border-radius:24px;background:linear-gradient(180deg,#FFF9F2,#FFF4E8);border:2.5px solid #E2B5A9;box-shadow:0 14px 30px rgba(120,60,30,.13)}
+.paycard[hidden]{display:none}
+.paycard .pay-kicker{margin:0 0 6px;color:#B03A2E;font-size:17px;font-weight:800;letter-spacing:.06em;text-align:center}
+.paycard h3{margin:0 0 16px;text-align:center;font-family:'Noto Serif CJK KR',serif;font-weight:800;font-size:27px;line-height:1.35;letter-spacing:-.02em;color:var(--ink)}
+.paylist{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:12px}
+.paylist li{display:flex;gap:12px;align-items:flex-start;font-size:20px;line-height:1.45;color:var(--ink)}
+.paylist li .pn{flex:0 0 32px;height:32px;border-radius:50%;background:#B03A2E;color:#fff;font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.paylist li b{font-weight:800}
+.paylist li em{font-style:normal;color:#5A4A3A;display:block;font-size:19px;line-height:1.5;margin-top:1px}
+.paybtn{display:flex;align-items:center;justify-content:center;text-align:center;width:100%;min-height:66px;padding:12px 16px;border-radius:18px;background:#B03A2E;color:#fff;text-decoration:none;font-family:'Noto Serif CJK KR',serif;font-weight:800;font-size:21px;line-height:1.3;letter-spacing:-.01em;box-shadow:0 5px 0 #8A2A20,0 14px 24px rgba(176,58,46,.28)}
+.paybtn:active{transform:translateY(2px);box-shadow:0 3px 0 #8A2A20}
+.payways{margin:14px 0 0;text-align:center;font-size:17px;font-weight:700;color:var(--ink)}
+.payhow{margin:10px 0 0;text-align:center;font-size:17px;line-height:1.55;color:#4A443B}
+
+/* ---------- 열람 코드 입력 (접힘) ---------- */
+.codebox{margin:14px 0 4px;text-align:center}
+.codebox[hidden]{display:none}
+.code-toggle{display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:10px 14px;background:none;border:0;color:var(--navy);font-family:inherit;font-size:18px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.code-toggle .caret{display:inline-block;transition:transform .15s}
+.code-toggle[aria-expanded="true"] .caret{transform:rotate(180deg)}
+.code-panel{margin-top:6px;padding:18px 16px 16px;border-radius:18px;background:var(--paper2);border:1.5px dashed var(--line);text-align:left}
+.code-panel[hidden]{display:none}
+.code-panel p{margin:0 0 12px;font-size:18px;color:var(--ink2);line-height:1.55;text-align:center}
+.code-row{display:flex;gap:10px}
+.code-row input{flex:1 1 auto;min-width:0;height:64px;border-radius:16px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-family:inherit;font-size:21px;font-weight:700;letter-spacing:.04em;padding:0 14px}
+.code-row input:focus{outline:3px solid rgba(34,58,94,.35);outline-offset:1px;border-color:var(--navy)}
+.code-btn{flex:0 0 100px;min-height:64px;border:0;border-radius:16px;background:#B03A2E;color:#fff;font-size:23px;font-weight:800;cursor:pointer;padding:0 10px}
+.code-panel .err{margin-top:12px}
+
+/* ---------- 유료 상세 풀이 ---------- */
+.unlocked{margin-top:26px;scroll-margin-top:12px}
+.unlocked[hidden]{display:none}
+.unlocked-head{text-align:center;padding:6px 2px 6px}
+.unlocked-head .kicker{margin-bottom:8px}
+.unlocked-head h2{font-family:'Noto Serif CJK KR',serif;font-weight:700;font-size:29px;line-height:1.42;margin:0 0 12px;letter-spacing:-.02em}
+.pcard{background:var(--paper2);border:1.5px solid var(--line);border-left:6px solid var(--gold);border-radius:18px;padding:24px 20px 20px;margin:16px 0;box-shadow:0 10px 26px rgba(80,60,20,.06)}
+.pcard h3{margin:0 0 14px;font-family:'Noto Serif CJK KR',serif;font-weight:800;font-size:25px;line-height:1.4;display:flex;gap:10px;align-items:flex-start}
+.pcard h3 .pno{flex:0 0 36px;height:36px;border-radius:50%;background:#B03A2E;color:#fff;font-family:'Noto Sans CJK KR',sans-serif;font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.pcard p{margin:0;font-size:21px;line-height:1.82}
+.pcard p + p{margin-top:12px}
+.pcard .pnote{margin-top:14px;padding:12px 14px;border-radius:12px;background:#F3EBDC;font-size:17px;line-height:1.55;color:var(--ink2)}
+.unlocked-foot{margin:22px 4px 0;text-align:center;font-size:18px;line-height:1.65;color:var(--ink2)}
+.unlocked-foot b{display:block;font-family:'Noto Serif CJK KR',serif;font-size:21px;color:var(--ink);margin-bottom:6px}
+
+/* ---------- share ---------- */
 .share{margin-top:24px}
-.share h3,.detail h3{font-family:'Noto Serif CJK KR',serif;font-weight:700;font-size:24px;margin:0 0 10px;line-height:1.4}
+.share h3{font-family:'Noto Serif CJK KR',serif;font-weight:700;font-size:24px;margin:0 0 10px;line-height:1.4}
 .share p{margin:0 0 14px;font-size:19px;color:var(--ink2)}
 .share pre{white-space:pre-wrap;margin:0 0 16px;padding:16px;border-radius:14px;background:#F5EEDF;border:1.5px dashed var(--line);font-family:inherit;font-size:19px;line-height:1.6;color:var(--ink)}
 .share .toast{margin:12px 0 0;text-align:center;font-size:18px;font-weight:600;color:var(--red-dark);min-height:26px;visibility:hidden}
 .share .toast.on{visibility:visible}
-.detail{margin-top:20px;background:linear-gradient(180deg,#FFFDF7,#FAF6EE)}
-.detail .kicker{margin-bottom:8px;font-size:16px}
-.detail p{margin:0 0 12px;font-size:19px;color:var(--ink2)}
-.detail ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
-.detail li{font-size:19px;padding-left:20px;position:relative}
-.detail li:before{content:"";position:absolute;left:2px;top:11px;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
 footer{margin-top:24px;text-align:center;color:var(--ink2);font-size:15px;line-height:1.65;padding:0 8px}
 footer b{color:var(--ink);font-family:'Noto Serif CJK KR',serif;letter-spacing:.04em}
 @media (max-width:360px){
@@ -147,6 +192,11 @@ footer b{color:var(--ink);font-family:'Noto Serif CJK KR',serif;letter-spacing:.
 </header>
 
 <div class="wrap">
+  <div class="wonbanner" id="wonBanner" hidden role="status">
+    <span class="wb-ico" aria-hidden="true">✔</span>
+    <span><b>결제 확인 완료!</b><br>아래에서 2027년 상세 풀이를 바로 읽어 보세요.</span>
+  </div>
+
   <section class="hero">
     <p class="kicker">2027 정미년 · 무료 신년운세</p>
     <h1>올 한 해, 내 사주에<br>어떤 복이 들어올까</h1>
@@ -196,12 +246,13 @@ footer b{color:var(--ink);font-family:'Noto Serif CJK KR',serif;letter-spacing:.
     </fieldset>
 
     <fieldset class="field">
-      <legend><span class="n">04</span> 요즘 가장 마음 쓰이는 것 <em>하나만 골라 주세요</em></legend>
+      <legend><span class="n">04</span> 제일 궁금한 것 고르기 <em>하나만 눌러 주세요</em></legend>
       <div class="worries">
-        <label><input type="radio" name="worry" value="money"><span class="box"><span class="dot"></span><span><b>2027 재물 · 금전</b><small>돈이 들어오는 자리와 새는 곳</small></span></span></label>
-        <label><input type="radio" name="worry" value="family"><span class="box"><span class="dot"></span><span><b>자식 · 가족 걱정</b><small>자식, 부모, 형제 사이의 일</small></span></span></label>
-        <label><input type="radio" name="worry" value="health"><span class="box"><span class="dot"></span><span><b>건강 · 말년 복</b><small>몸과 마음, 늘그막의 복</small></span></span></label>
-        <label><input type="radio" name="worry" value="social"><span class="box"><span class="dot"></span><span><b>인간관계 · 구설</b><small>사람과 말, 오해와 시비</small></span></span></label>
+        <label><input type="radio" name="worry" value="money"><span class="box"><span class="dot"></span><span><b>💰 돈 · 집 · 이사</b><small>돈 새는 곳, 집·계약·보증</small></span></span></label>
+        <label><input type="radio" name="worry" value="health"><span class="box"><span class="dot"></span><span><b>🌿 건강 · 기력</b><small>지치기 쉬운 계절, 잠과 체력</small></span></span></label>
+        <label><input type="radio" name="worry" value="family"><span class="box"><span class="dot"></span><span><b>👪 자식 · 가족</b><small>자식 일, 결혼·손주, 집안 경사</small></span></span></label>
+        <label><input type="radio" name="worry" value="people"><span class="box"><span class="dot"></span><span><b>🤝 배우자 · 사람</b><small>서운함 덜 쌓는 말투, 멀리할 사람</small></span></span></label>
+        <label><input type="radio" name="worry" value="late"><span class="box"><span class="dot"></span><span><b>🕊️ 말년 복</b><small>내 인생 언제 편해지나, 숨통 트이는 때</small></span></span></label>
       </div>
     </fieldset>
 
@@ -217,6 +268,13 @@ footer b{color:var(--ink);font-family:'Noto Serif CJK KR',serif;letter-spacing:.
       <div class="tags" id="rTags"></div>
     </div>
 
+    <article class="rcard accent">
+      <h3>제일 궁금한 것 <span class="chip" id="cWorry"></span></h3>
+      <p id="rWorry"></p>
+    </article>
+
+    <div id="ctaMid"></div>
+
     <article class="rcard">
       <h3>한 해의 큰 흐름 <span class="chip" id="cBranch"></span></h3>
       <p id="rBranch"></p>
@@ -228,17 +286,36 @@ footer b{color:var(--ink);font-family:'Noto Serif CJK KR',serif;letter-spacing:.
       <p id="rElem"></p>
     </article>
 
-    <article class="rcard accent">
-      <h3>올해 가장 마음 쓰이는 것 <span class="chip" id="cWorry"></span></h3>
-      <p id="rWorry"></p>
-    </article>
-
     <article class="rcard">
       <h3>2027년 꼭 챙길 세 가지</h3>
       <ul id="rTips"></ul>
     </article>
 
-    <div class="again"><button type="button" class="linkbtn" id="againBtn">다른 생년월일로 다시 풀어 보기</button></div>
+    <div id="ctaBottom"></div>
+
+    <div class="codebox" id="codeBox">
+      <button type="button" class="code-toggle" id="codeToggle" aria-expanded="false" aria-controls="codePanel">이미 결제하셨다면 열람 코드 입력 <span class="caret" aria-hidden="true">▾</span></button>
+      <div class="code-panel" id="codePanel" hidden>
+        <p>결제하실 때 받으신 열람 코드를 넣어 주세요.</p>
+        <div class="code-row">
+          <input id="codeInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="열람 코드" placeholder="열람 코드">
+          <button type="button" class="code-btn serif" id="codeBtn">열기</button>
+        </div>
+        <p class="err" id="codeErr" role="alert"></p>
+      </div>
+    </div>
+
+    <section class="unlocked" id="unlockPane" hidden aria-live="polite">
+      <div class="unlocked-head">
+        <p class="kicker">2027 정미년 · 상세 풀이</p>
+        <h2 id="dTitle" class="serif"></h2>
+        <div class="tags" id="dTags"></div>
+      </div>
+      <div id="dSections"></div>
+      <p class="unlocked-foot" id="dFoot"></p>
+    </section>
+
+    <div class="reset"><button type="button" class="linkbtn" id="resetBtn">다른 생년월일로 다시 풀어 보기</button></div>
   </section>
 
   <section class="share card" id="shareCard">
@@ -249,16 +326,6 @@ footer b{color:var(--ink);font-family:'Noto Serif CJK KR',serif;letter-spacing:.
     <p class="toast" id="toast" role="status"></p>
   </section>
 
-  <section class="detail card" id="detail">
-    <p class="kicker">더 깊이 보고 싶은 분께</p>
-    <h3 class="serif">2027년 상세 신년풀이</h3>
-    <p>한 해의 흐름을 열두 달로 나누어, 재물·가족·건강 세 갈래로 차분히 풀어 드리는 깊은 풀이입니다.</p>
-    <ul>
-      <li>열두 달 월별 흐름</li>
-      <li>재물 · 가족 · 건강 깊이 풀이</li>
-      <li>띠와 일주를 함께 본 종합 정리</li>
-    </ul>
-  </section>
 
   <footer>
     <b>복담사주</b> · 2027 정미년 무료 신년운세<br>
@@ -322,14 +389,220 @@ var ILJU = [
  '불 뿜는 산, 열정과 고집','너른 밭, 포용심 많음','순수한 쇠, 원칙이 분명','맑은 보석, 깔끔하고 완벽을 바람','큰물이 산을 만남, 의리','큰 비, 넓고 포용적'
 ];
 
-/* ---------- 고민별 풀이 & 챙길 세 가지 ---------- */
+/* ---------- 제일 궁금한 것 5가지 (무료 요약 + 챙길 세 가지) ---------- */
 var WORRY = {
-  money:{label:'2027 재물 · 금전', title:'재물 · 금전', text:'들어오는 돈은 꾸준하나, 새는 곳을 먼저 막아야 하는 해입니다. 보증과 큰 투자, 지인과의 돈 거래는 두 번 생각하시고, 지출은 가족과 함께 장부로 남기세요. 가을 이후에 한 번 정리하시면 마음이 놓입니다.', tips:['큰 지출은 하루 자고 결정하세요.','보증과 지인 대출은 정중히 거절하세요.','가계부를 가족과 한 달에 한 번 함께 보세요.']},
-  family:{label:'자식 · 가족 걱정', title:'자식 · 가족', text:'자식은 부모의 말보다 뒤에서 지켜봐 주는 눈빛을 더 크게 느낍니다. 올해는 조언을 반으로 줄이고, 밥 한 끼 같이 앉는 자리를 늘리세요. 집안의 큰일은 형제와 미리 상의해 두시면 서운함이 줄어듭니다.', tips:['조언은 반으로 줄이고, 들어 주는 시간을 늘리세요.','한 달에 한 번, 가족과 밥 한 끼 앉으세요.','집안 큰일은 형제와 미리 상의하세요.']},
-  health:{label:'건강 · 말년 복', title:'건강 · 말년 복', text:'큰 병보다 잔병을 오래 끄는 것이 무서운 해입니다. 혈압과 혈당, 허리를 정기적으로 살피고, 밤늦은 식사와 술은 줄이세요. 걸음과 잠을 규칙적으로 지키시면 말년 복이 차곡차곡 쌓입니다.', tips:['아침 혈압과 혈당을 정기적으로 보세요.','밤늦은 식사와 술을 줄이세요.','하루 삼십 분 걷고, 잠은 일찍 자세요.']},
-  social:{label:'인간관계 · 구설', title:'인간관계 · 구설', text:'말 한마디가 길게 번질 수 있는 해입니다. 서운한 일은 그 자리에서 다투기보다 하루 뒤에 말하고, 모임에서 남의 이야기는 화제로 삼지 마세요. 오래된 친구와의 작은 약속을 지키는 것이 복을 지키는 길입니다.', tips:['서운한 말은 하루 뒤에 꺼내세요.','모임에서 남의 이야기는 화제로 삼지 마세요.','오래된 친구와의 작은 약속을 지키세요.']}
+  money:{label:'돈 · 집 · 이사', title:'돈 · 집 · 이사',
+    text:'들어오는 돈은 꾸준하나, 새는 곳을 먼저 막아야 하는 해입니다. 집을 옮기거나 계약하실 일이 있으면 글씨로 남기고, 가족이라도 보증과 큰돈 거래는 정중히 미루시는 편이 안전합니다. 가을 이후에 한 번 정리하시면 마음이 놓입니다.',
+    tips:['큰 지출은 하루 자고 결정하세요.','보증과 지인 대출은 정중히 거절하세요.','가계부를 가족과 한 달에 한 번 함께 보세요.']},
+  health:{label:'건강 · 기력', title:'건강 · 기력',
+    text:'큰 병보다 잔병을 오래 끄는 것이 무서운 해입니다. 혈압과 혈당, 허리를 정기적으로 살피고, 밤늦은 식사와 술은 줄이세요. 걸음과 잠을 규칙적으로 지키시면 말년 복이 차곡차곡 쌓입니다.',
+    tips:['아침 혈압과 혈당을 정기적으로 보세요.','밤늦은 식사와 술을 줄이세요.','하루 삼십 분 걷고, 잠은 일찍 자세요.']},
+  family:{label:'자식 · 가족', title:'자식 · 가족',
+    text:'자식은 부모의 말보다 뒤에서 지켜봐 주는 눈빛을 더 크게 느낍니다. 올해는 조언을 반으로 줄이고, 밥 한 끼 같이 앉는 자리를 늘리세요. 집안의 큰일은 형제와 미리 상의해 두시면 서운함이 줄어듭니다.',
+    tips:['조언은 반으로 줄이고, 들어 주는 시간을 늘리세요.','한 달에 한 번, 가족과 밥 한 끼 앉으세요.','집안 큰일은 형제와 미리 상의하세요.']},
+  people:{label:'배우자 · 사람', title:'배우자 · 사람',
+    text:'말 한마디가 길게 번질 수 있는 해입니다. 서운한 일은 그 자리에서 다투기보다 하루 뒤에 말하고, 모임에서 남의 이야기는 화제로 삼지 마세요. 배우자에게 고마운 말을 하루 한 번 먼저 꺼내 보시면 사이가 부드러워집니다.',
+    tips:['서운한 말은 하루 뒤에 꺼내세요.','모임에서 남의 이야기는 화제로 삼지 마세요.','오래된 친구와의 작은 약속을 지키세요.']},
+  late:{label:'말년 복', title:'말년 복 · 내 인생 언제 편해지나',
+    text:'지금까지 애써 오신 세월이 올해부터 조금씩 숨통으로 돌아오는 해입니다. 큰 변화를 서두르기보다 몸과 마음을 돌보며 한 해를 정갈하게 보내시면, 내년 봄부터 기운이 한결 고르게 올라옵니다. 주위에 베푸신 만큼 늦게라도 넉넉히 돌아옵니다.',
+    tips:['올해는 몸과 마음을 돌보는 일을 첫째로 두세요.','오래 미뤄 둔 작은 소원 하나를 꺼내 보세요.','가족·친구와 마음 편한 자리를 자주 만드세요.']}
 };
 
+/* ---------- 2027 상세 풀이: 6대 섹션 × (띠 12 · 오행 5 · 궁금한 것 5) ---------- */
+var SECTIONS = [
+{
+  emoji:'💰', title:'노후 돈 · 집 · 문서운',
+  branch:[
+    '올해는 문서와 계약에서 작은 허점이 드러나기 쉬운 자리입니다. 집을 옮기거나 계약하실 일이 있으면 글씨로 남기고, 가족이라도 보증이나 큰돈 거래는 정중히 미루시는 편이 안전합니다. 6월과 7월에는 지출이 새지 않게 장부를 한 번 점검해 보세요.',
+    '집이나 가족 사이에 큰 변화가 들어오는 해입니다. 집을 팔거나 옮기는 일은 두 달 이상 지켜보고 결정하시고, 계약서는 꼼꼼히 읽어야 합니다. 7월과 1월에는 큰 지출을 한 박자 미루시면 좋습니다.',
+    '큰 변동 없이 잔잔하게 흐르는 만큼, 새로 벌이기보다 지금 가진 것을 지키는 데서 복이 나옵니다. 오래 미뤄 둔 서류(연금·보험·등기)를 정리하기 좋은 해입니다. 8월에는 서두른 투자를 피하세요.',
+    '복이 모여드는 해라 오랜 친구나 손윗사람을 통해 돈이 되는 자리가 들어올 수 있습니다. 다만 자식 일에 돈을 너무 앞서 쓰지는 마시고, 큰 지출은 가족과 함께 정하세요. 9월과 3월에는 지출을 조심하시면 좋습니다.',
+    '살림을 다지는 해입니다. 집 안 고칠 곳을 손보거나 오래된 빚과 물건을 정리하시면 재물이 가벼워집니다. 10월과 4월에는 큰 지출을 앞두고 하루 자고 결정하세요.',
+    '의욕이 앞서 지출도 따라 커지기 쉬운 해입니다. 새로운 수익 자리보다 지금 들어오는 돈을 지키는 데 마음을 두시고, 11월에는 지갑이 열리기 쉬우니 조심하세요.',
+    '귀인이 따르는 해입니다. 사람을 통해 일이 풀리니 돈에 관한 일은 혼자 삭이지 말고 믿을 만한 분과 상의하세요. 다만 동업이나 가까운 사이의 돈 얽힘은 서류로 남겨 두셔야 하고, 6월과 12월에는 큰 지출을 한 번 점검해 보세요.',
+    '내 해를 맞아 마음이 예민해지기 쉬운 만큼 돈에 관한 결정도 서두르지 마세요. 큰 계약이나 이사는 꼭 올해 해야 할 이유가 없다면 내년 봄을 기다리셔도 좋습니다. 1월과 7월, 10월에는 지출을 살피세요.',
+    '흐름이 고른 해라 해 오던 일을 마무리하면 성실한 만큼 돌아옵니다. 새로 크게 벌이기보다 정기 예금이나 월세 같은 익숙한 자리가 올해는 더 든든합니다. 2월에는 큰 지출을 미루세요.',
+    '안을 정리하기 좋은 해입니다. 오래 미뤄 둔 지출을 정리하고 줄일 수 있는 정기 지출을 덜어내면 재물이 넉넉해집니다. 3월에는 계약서를 두 번 읽으세요.',
+    '마음이 조급해져 서두른 결정이 탈이 되기 쉬운 해입니다. 큰 지출은 하루 자고 가족과 상의한 뒤에 하세요. 4월과 7월에는 특히 지출과 구설을 조심하시면 좋습니다.',
+    '말년 복이 모여드는 해라 돈도 은근히 들어옵니다. 다만 들뜬 마음에 큰돈을 쓰거나 아는 사람의 부탁에 거액을 대여하면 복이 빠져나가니 지출은 가족과 함께 정하세요. 5월에는 지출을 조심하시면 좋습니다.'
+  ],
+  elem:[
+    '일간이 나무 기운이라 베풀고 가꾸는 자리에 돈이 많이 듭니다. 자식이나 후배를 돕는 지출은 좋지만 보증은 반드시 피하시고, 가계부를 한 달에 한 번 적어 보세요.',
+    '불 기운이라 벌고 쓰는 속도가 빠릅니다. 큰 지출은 하루 자고, 충동구매를 줄이시면 들어오는 돈이 차곡차곡 모입니다.',
+    '흙 기운은 지키고 모으는 힘이 큽니다. 집이나 문서 운이 비교적 안정적이니 계약은 글씨로 꼼꼼히 남기시면 재물이 오래갑니다.',
+    '쇠 기운은 계산이 분명해 돈을 다루는 눈이 밝습니다. 다만 원칙을 앞세우다 가족과 소소한 다툼이 생길 수 있으니 돈 이야기는 부드럽게 꺼내세요.',
+    '물 기운은 재주가 많아 여러 곳에서 수입이 생기기 쉽습니다. 다만 새는 곳도 여러 곳이니 정기 지출을 정리하고 비상금을 따로 두세요.'
+  ],
+  worry:{
+    money:'지금 가장 궁금해하시는 돈 이야기는 위의 조심할 달을 피해 결정하시면 한결 편안합니다.',
+    health:'몸을 돌보는 지출은 아끼지 마시되, 한 달 예산을 정해 두고 쓰시면 재물도 지켜집니다.',
+    family:'자식에게 보태 주는 돈은 한도와 적은 가족과 미리 정해 두시면 서운함이 남지 않습니다.',
+    people:'지인과의 돈 거래는 정중히 거절하시고, 부탁이 오면 하루 묵혔다가 답하세요.',
+    late:'말년을 위해서는 욕심내는 투자보다 안전한 예금과 건강에 돈을 쓰시는 편이 낫습니다.'
+  }
+},
+{
+  emoji:'🌿', title:'건강 · 기력 · 계절 관리',
+  branch:[
+    '잠과 귀, 허리 쪽이 예민해지기 쉬운 해입니다. 밤늦게 화면을 보는 시간을 줄이고 잠자리를 일찍 정하시면 기력이 한결 나아집니다. 6월과 7월에는 더위에 지치기 쉬우니 물을 자주 드세요.',
+    '허리와 관절, 소화기를 먼저 살펴야 하는 해입니다. 갑자기 무리한 운동보다 산책과 스트레칭으로 몸을 부드럽게 풀어 주세요. 7월에는 찬 음식을 조심하고 1월에는 감기와 관절을 살피세요.',
+    '큰 탈 없이 잔잔한 흐름이지만 바깥 활동을 줄이고 규칙적인 생활을 지키는 것이 보약입니다. 8월 무렵에는 컨디션이 흔들리기 쉬우니 무리한 일정은 피하세요.',
+    '복이 들어오는 해라 기운도 함께 오릅니다. 다만 들뜬 마음에 잠을 줄이기 쉬우니 밤에는 일찍 몸을 눕히세요. 3월과 9월에는 호흡기와 피부를 살피시면 좋습니다.',
+    '살림을 다지느라 몸을 많이 쓰기 쉬운 해입니다. 허리와 무릎을 아끼며 집안일은 가족과 나누어 하세요. 4월과 10월 환절기에는 관절과 소화기를 살피세요.',
+    '기운이 뜨겁게 타오르는 해라 혈압과 잠을 살펴야 합니다. 말이 날카로워지기 쉬우니 한 박자 쉬어 가시고, 5월과 6월 더위에는 특히 무리하지 마세요.',
+    '귀인이 따르는 해라 기운이 넉넉하지만 술자리와 모임이 늘면 몸이 먼저 지칩니다. 일주일에 이틀은 몸을 쉬게 하고 12월에는 잠과 허리를 살피세요.',
+    '내 해를 맞아 잔병이 오르내리기 쉬우니 올해는 남의 일보다 내 몸과 마음을 돌보는 데 집중하세요. 밤에는 마음을 비우고 일찍 주무시며 1월과 7월에는 몸을 따뜻하게 하세요.',
+    '흐름이 고른 해라 체력도 무난합니다. 해 오던 운동을 꾸준히 이어 가시면 좋고 2월과 8월에는 무리한 일정을 피하세요.',
+    '안을 정리하기 좋은 해입니다. 올해는 건강검진을 한 번 받아 보시고 오래 미뤄 둔 치과와 안과도 다녀오시면 마음이 가벼워집니다. 3월에는 알레르기와 피부를 조심하세요.',
+    '마음이 조급해지면 잠도 얕아지기 쉬운 해입니다. 저녁 늦은 식사와 술을 줄이고 4월과 7월에는 소화기와 허리를 살피세요.',
+    '말년 복이 모여드는 해라 기운도 오릅니다. 다만 들뜬 마음에 무리하기 쉬우니 일정은 여유 있게 잡고 5월과 11월에는 잠과 허리를 살피세요.'
+  ],
+  elem:[
+    '나무 기운은 간과 눈, 근육과 잠의 흐름을 타므로 밤늦은 화면 사용을 줄이고 눈을 자주 쉬게 해 주세요.',
+    '불 기운은 심장과 혈압, 잠을 타므로 짠 음식과 늦은 술을 줄이고 따뜻한 차로 마음을 가라앉히세요.',
+    '흙 기운은 소화기와 허리, 근육을 타므로 식사는 제때에 천천히 하시고 배를 따뜻하게 해 주세요.',
+    '쇠 기운은 폐와 호흡기, 피부를 타므로 찬 바람과 건조한 방을 조심하고 물을 자주 드세요.',
+    '물 기운은 신장과 허리, 귀와 잠을 타므로 물을 자주 마시고 밤에는 일찍 잠자리에 드세요.'
+  ],
+  worry:{
+    money:'돈 걱정이 크실수록 잠을 줄이기 쉬우니, 잠부터 챙기셔야 재물도 따라옵니다.',
+    health:'지금 가장 궁금한 건강·기력은 위의 지치기 쉬운 계절을 미리 살펴 두시면 훨씬 수월합니다.',
+    family:'자식 걱정에 밤을 지새우시기보다 함께 걸을 시간을 늘리시면 마음도 몸도 가벼워집니다.',
+    people:'사람 때문에 상한 마음은 잠을 방해하니, 저녁에는 그 일을 접어 두고 일찍 쉬세요.',
+    late:'말년 복은 몸에서 시작됩니다. 올해는 걷기와 잠을 규칙적으로 지키시는 것이 가장 큰 밑천입니다.'
+  },
+  note:'이 내용은 병을 진단하는 말씀이 아니라 생활 리듬을 돌아보는 참고입니다. 몸이 불편하시면 꼭 병원에서 진료를 받으세요.'
+},
+{
+  emoji:'👪', title:'자식 · 결혼 · 손주 복',
+  branch:[
+    '자식과의 대화가 오해로 번지기 쉬운 자리입니다. 서운한 말은 삼키고 자식의 선택은 한 발 물러서 지켜봐 주시면 사이가 좋아집니다. 6월에는 자식 일에 감정적으로 나서지 마세요.',
+    '자식이 일이나 거처를 옮기려는 생각이 들 수 있는 해입니다. 부모가 먼저 결정을 재촉하기보다 두 달쯤 지켜보며 응원해 주시면 좋은 결과가 옵니다.',
+    '자식은 부모의 말보다 뒤에서 지켜봐 주는 눈빛을 더 크게 느낍니다. 올해는 조언을 반으로 줄이고 밥 한 끼 함께 앉는 자리를 늘려 보세요.',
+    '집안의 경사 기운이 들어오는 해입니다. 자식의 결혼이나 손주 소식처럼 기쁜 일이 흐를 수 있으니 먼저 축복해 주시고 잔소리는 덜어내세요.',
+    '살림을 다지다 자식과 부엌에서 부딪히기 쉽습니다. 손주를 돌보는 일은 기쁨이지만 몸을 먼저 살피고 자식과는 일정을 미리 의논하세요.',
+    '의욕이 앞서 자식 일에 이래라저래라 하기 쉬운 해입니다. 조언은 한 번만 하고 나머지는 응원으로 채우시면 자식이 더 가까이 옵니다.',
+    '귀인이 따르는 해라 자식 일에 좋은 소식이 들어올 수 있습니다. 다만 동업이나 자식과의 돈 얽힘은 서류로 확실히 남기세요.',
+    '자식 일에 마음이 오르내리기 쉬운 해입니다. 큰일은 자식과 함께 상의하되 결정은 자식의 몫으로 남겨 주시면 서운함이 줄어듭니다.',
+    '흐름이 고른 해라 가족 사이가 무난합니다. 자식과의 약속을 지키고 손주와의 작은 시간을 자주 만들어 보세요.',
+    '서운한 마음은 쌓아 두지 말고 자식에게 말로 풀어 보세요. 올해는 자식에게 문자 한 통을 먼저 보내는 것이 사이를 열어 줍니다.',
+    '마음이 조급해져 자식 일에 먼저 나서기 쉬운 해입니다. 한 주만 기다렸다 하시고 자식의 결정을 존중해 주시면 좋습니다.',
+    '자녀와의 일이 기쁨으로 돌아오는 해입니다. 자식의 소식에 먼저 박수를 보내 주시고, 집안 경사는 가족과 함께 나누세요.'
+  ],
+  elem:[
+    '나무 기운은 자식과 후배를 위하는 마음이 큰 만큼 응원의 말은 크게, 참견은 작게 해 주세요.',
+    '불 기운은 자식 일에 마음이 급해지기 쉬우니 화가 날 때는 하루 뒤에 말하세요.',
+    '흙 기운은 집안을 중재하는 역할이 어울립니다. 형제 사이의 일은 먼저 물어보고 상의하시면 서운함이 줄어듭니다.',
+    '쇠 기운은 원칙이 바른 만큼 자식에게 잔소리가 되기 쉬우니 말끝을 부드럽게 다듬어 주세요.',
+    '물 기운은 마음이 섬세해 자식의 말 한마디에 오래 마음 쓰기 쉬우니 너그러운 귀를 먼저 열어 주세요.'
+  ],
+  worry:{
+    money:'자식에게 보태 주는 돈은 한도와 적은 가족과 미리 정해 두시면 서운함이 남지 않습니다.',
+    health:'자식 걱정에 밤을 지새우시기보다 함께 걸을 시간을 늘리시면 마음도 몸도 가벼워집니다.',
+    family:'지금 가장 궁금한 자식·가족 문제는 한 걸음 물러서 지켜봐 주시는 것이 올해의 해법입니다.',
+    people:'배우자와 자식 사이의 말을 전할 때는 좋은 말은 그대로, 섭섭한 말은 반으로 줄여 전하세요.',
+    late:'손주와 보내는 작은 시간이 말년 복을 키웁니다. 올해는 그 자리를 자주 만들어 보세요.'
+  }
+},
+{
+  emoji:'🤝', title:'배우자 · 주변 사람 지혜',
+  branch:[
+    '말 한마디가 길게 번질 수 있는 해입니다. 서운한 일은 그 자리에서 다투기보다 하루 뒤에 말하고, 모임에서 남의 이야기는 화제로 삼지 마세요.',
+    '가까운 사이일수록 말투가 툭툭 해지기 쉬운 해입니다. 배우자에게 고마운 말을 하루에 한 번 먼저 꺼내 보시면 사이가 한결 부드러워집니다.',
+    '바깥 약속보다 가까운 사람과의 약속을 지키는 데 힘을 쏟으시면 복이 쌓입니다. 오랜 친구에게 먼저 연락해 보세요.',
+    '손윗사람이나 오랜 친구를 통해 좋은 인연이 이어집니다. 다만 주변 사람의 부탁에 감정적으로 응하지는 마세요.',
+    '집안일을 둘러싸고 배우자와 부딪히기 쉬운 해입니다. 일을 나누어 맡고 고마움을 말로 자주 전하세요.',
+    '말이 날카로워지기 쉬운 해입니다. 서운한 감정은 참지 말고 부드럽게 말로 꺼내세요.',
+    '사람을 통해 일이 풀리는 해입니다. 혼자 삭이지 말고 주변에 도움을 청하세요. 다만 돈 얽힘은 서류로 남겨 두세요.',
+    '마음이 예민해져 가까운 사람에게 서운함을 쌓기 쉬운 해입니다. 오늘 고마웠던 일 한 가지를 말로 전해 보세요.',
+    '무난하게 흐르는 해입니다. 말조심만 하시면 사람 사이가 한결 편안합니다.',
+    '서운한 마음은 쌓아 두지 말고 가까운 사람에게 말로 풀어 보세요. 올해는 먼저 마음을 여는 쪽이 이깁니다.',
+    '구설과 오해가 생기기 쉬운 해입니다. 모임에서는 듣는 쪽에 서시고 말은 부드럽게 다듬어 주세요.',
+    '오랜 친구와 형제 사이에서 좋은 인연이 다시 이어집니다. 함께 오래 앉아 차라도 나누어 보세요.'
+  ],
+  elem:[
+    '나무 기운은 오해를 풀고 화해를 이끄는 데 강점이 있습니다. 먼저 손내미는 편이 되세요.',
+    '불 기운은 감정이 앞서기 쉬우니 말하기 전에 세 번 숨을 고르는 습관이 약이 됩니다.',
+    '흙 기운은 신뢰를 주는 만큼 다른 사람의 걱정까지 떠안지 않게 경계를 지켜 주세요.',
+    '쇠 기운은 말이 곧아 오해를 받기 쉬우니 같은 말도 부드럽게 한 겹 싸서 전하세요.',
+    '물 기운은 사람을 편하게 하니 서운한 감정도 물 흐르듯 담담히 꺼내 보세요.'
+  ],
+  worry:{
+    money:'돈 이야기는 사람을 서운하게 하기 쉬우니, 솔직하되 부드럽게 꺼내세요.',
+    health:'서운한 마음이 오래 쌓이면 몸이 먼저 시드니, 말로 풀어 잠을 지키세요.',
+    family:'배우자와 자식 사이의 말을 전할 때는 좋은 말은 그대로, 섭섭한 말은 반으로 줄여 전하세요.',
+    people:'지금 가장 궁금한 배우자·사람 문제는 한 박자 쉬어 말하기가 열쇠입니다.',
+    late:'마음 편한 사람과의 자리가 말년의 복입니다. 올해는 그 자리를 자주 만드세요.'
+  }
+},
+{
+  emoji:'🕊️', title:'내 인생 언제 편해지나 · 말년 복',
+  branch:[
+    '지금까지 참고 가꿔 오신 세월이 쌓여 올해는 숨통이 조금씩 트이는 자리입니다. 1월과 8월 무렵 기운이 고르게 흐르니 그때 마음에 두었던 작은 일을 하나 꺼내 보세요.',
+    '큰 변화를 겪는 해일수록 그 뒤에는 안정이 옵니다. 5월과 9월에 한숨 돌리는 기운이 들어오니 서두르지 마시고 올해를 매듭 짓는 마음으로 보내세요.',
+    '잔잔한 흐름 속에 복이 차곡차곡 쌓이는 해입니다. 6월과 11월 무렵 숨통이 트이니 그때부터 새 마음으로 작은 일을 시작해 보세요.',
+    '올해는 말년 복이 모여드는 뿌리가 되는 해입니다. 7월과 11월에 기운이 고르니 올해 시작한 작은 일이 몇 년 뒤에 열매로 돌아옵니다.',
+    '살림을 다지는 세월 끝에 안정이 찾아옵니다. 9월과 12월 무렵 숨통이 트이니 그때 집안일을 정리하고 몸을 돌보세요.',
+    '올해는 뜨거운 기운을 한 번 쉬어 가는 해입니다. 8월과 1월에 기운이 고르니 그때 마음이 편해지는 자리를 찾아 보세요.',
+    '귀인이 따르는 해라 사람을 통해 숨통이 트입니다. 2월과 10월에 기운이 고르니 미뤄 둔 일을 그때 하나씩 풀어 보세요.',
+    '내 해를 맞아 잠시 쉬어 가는 해입니다. 6월과 11월부터 기운이 올라오니 올해는 몸과 마음을 돌보는 데 집중하시면 내년이 편안합니다.',
+    '해 오던 일을 마무리하면 그만큼 돌아옵니다. 4월과 12월에 기운이 고르니 오래 끌어 온 일을 그때 매듭지어 보세요.',
+    '안을 정리하는 해라 마음이 가벼워집니다. 4월과 5월에 숨통이 트이니 기대하던 일을 그때 시작해 보세요.',
+    '조급함을 다스리면 복이 오래 남습니다. 3월과 6월에 기운이 고르니 그때 가족과 함께 마음 편한 자리를 만들어 보세요.',
+    '말년 복이 모여드는 해입니다. 2월과 3월, 7월에 기운이 고르니 주위에 베푸신 만큼 넉넉히 돌아옵니다.'
+  ],
+  elem:[
+    '봄날의 나무처럼 늦게 피는 복이 있습니다. 지금까지 베푸신 것들이 뒤에 그늘로 돌아오니 조급해하지 마세요.',
+    '불 기운은 끝내 따뜻함을 남깁니다. 열정이 식었다고 서운해하지 마시고 작은 즐거움을 다시 찾아보세요.',
+    '흙 기운은 쌓인 세월만큼 든든해집니다. 늦게라도 신뢰가 재물과 사람으로 돌아오니 서두르지 마세요.',
+    '쇠 기운은 단단해지는 복이 있습니다. 한평생 지킨 원칙이 평판과 존경으로 돌아옵니다.',
+    '물 기운은 돌고 돌아 자리 잡습니다. 어려웠던 시기도 지나가니 마음이 편한 방향으로 천천히 움직이세요.'
+  ],
+  worry:{
+    money:'말년을 위해서는 욕심내는 투자보다 안전한 예금과 건강에 돈을 쓰시는 편이 낫습니다.',
+    health:'말년 복은 몸에서 시작됩니다. 올해는 걷기와 잠을 규칙적으로 지키시는 것이 가장 큰 밑천입니다.',
+    family:'손주와 보내는 작은 시간이 말년 복을 키웁니다. 올해는 그 자리를 자주 만들어 보세요.',
+    people:'마음 편한 사람과의 자리가 말년의 복입니다. 올해는 그 자리를 자주 만드세요.',
+    late:'지금 가장 궁금한 말년 복은 위의 숨통 트이는 시기를 마음에 두고 천천히 준비하시면 됩니다.'
+  }
+},
+{
+  emoji:'🍀', title:'2027 정미년 복 부르는 습관',
+  branch:[
+    '올해 나에게 어울리는 색은 하늘색과 검정, 방향은 북쪽입니다. 아침에 미지근한 물 한 잔, 저녁에 오늘 고마웠던 일 한 가지를 적어 보세요.',
+    '어울리는 색은 노란색과 연둣빛, 방향은 북동쪽입니다. 아침 일찍 일어나 창을 열고 저녁에는 따뜻한 물로 손발을 담가 보세요.',
+    '어울리는 색은 초록과 하늘색, 방향은 동쪽입니다. 아침 산책 삼십 분, 저녁에는 오늘 내린 결정을 한 줄 적어 보세요.',
+    '어울리는 색은 초록과 검정, 방향은 동쪽입니다. 아침에 커튼을 활짝 열고 저녁에는 가족에게 고마운 말 한마디를 전하세요.',
+    '어울리는 색은 노란색과 금색, 방향은 남서쪽입니다. 아침에 미지근한 물 한 잔을 마시고 저녁에는 내일 할 일을 세 가지만 적어 보세요.',
+    '어울리는 색은 붉은색과 푸른색, 방향은 남쪽입니다. 아침에 심호흡 열 번, 저녁에는 밤늦은 화면을 줄이고 일찍 잠자리에 드세요.',
+    '어울리는 색은 붉은색과 노란색, 방향은 남쪽입니다. 아침에 가벼운 스트레칭, 저녁에는 고마운 사람에게 문자 한 통을 보내 보세요.',
+    '어울리는 색은 노란색과 연한 갈색, 방향은 남서쪽입니다. 아침에 햇살을 쬐고 저녁에는 따뜻한 차 한 잔과 함께 마음을 가라앉히세요.',
+    '어울리는 색은 흰색과 회색, 방향은 서쪽입니다. 아침에 미지근한 물 한 잔, 저녁에는 오늘 잘한 일 하나를 스스로 칭찬해 주세요.',
+    '어울리는 색은 흰색과 금색, 방향은 서쪽입니다. 아침 일찍 창을 열고 저녁에는 오래 미뤄 둔 연락 한 통을 해 보세요.',
+    '어울리는 색은 노란색과 붉은색, 방향은 남서쪽입니다. 아침에 가벼운 걷기, 저녁에는 감사한 일 세 가지를 떠올려 보세요.',
+    '어울리는 색은 검정과 하늘색, 방향은 북쪽입니다. 아침에 물 한 잔과 스트레칭, 저녁에는 가족과 함께 차 한 잔 나누세요.'
+  ],
+  elem:[
+    '나무 기운을 돋우는 습관은 책 한 쪽 읽기와 초록 식물 돌보기입니다.',
+    '불 기운을 다스리는 습관은 아침 햇살 쬐기와 따뜻한 차 마시기입니다.',
+    '흙 기운을 돋우는 습관은 제때 먹기와 노란 음식(단호박·생강차) 챙겨 먹기입니다.',
+    '쇠 기운을 맑게 하는 습관은 창문 열어 환기하기와 깊게 숨 쉬기입니다.',
+    '물 기운을 북돋는 습관은 물 자주 마시기와 밤 일찍 잠자리에 들기입니다.'
+  ],
+  worry:{
+    money:'올해는 지출을 하루 한 줄 적어 보시고, 새는 정기 결제 하나를 정리해 보세요.',
+    health:'올해는 잠자리에 드는 시간을 열 분만 앞당겨 보세요.',
+    family:'올해는 가족에게 고마운 말을 하루 한 번 먼저 전해 보세요.',
+    people:'올해는 서운한 말을 하루 묵혔다가 부드럽게 꺼내 보세요.',
+    late:'올해는 아침마다 창을 열고 심호흡 열 번을 해 보세요.'
+  }
+}
+];
+
+var PAY_URL = 'https://www.latpeed.com/products/OnaQ0?utm_source=saju50&utm_medium=cta';
+var PASS_CODE = 'BOK2027FULL';
+var STORE_KEY = 'bokdam2027.saju.v1';
+var UNLOCK_KEY = 'bokdam2027.unlock.v1';
 var SITE = 'https://js8999-sys.github.io/saju50/';
 
 /* ---------- helpers ---------- */
@@ -392,8 +665,85 @@ function yearCycle(y){ return ((y - 4) % 60 + 60) % 60; }
 })();
 
 /* ---------- render result ---------- */
+var PAY_LIST = [
+  ['노후 돈 · 집 · 문서운', '돈 새는 구멍, 집·계약, 보증 조심할 달'],
+  ['건강 · 기력 · 계절 관리', '지치기 쉬운 계절, 잠·체력 챙기는 법'],
+  ['자식 · 결혼 · 손주 복', '어디까지 나설지, 응원할 때, 집안 경사'],
+  ['배우자 · 주변 사람 지혜', '서운함 덜 쌓는 말투, 멀리할 관계'],
+  ['내 인생 언제 편해지나', '숨통 트이는 계절과 시기 (말년 복)'],
+  ['2027 정미년 복 부르는 습관', '어울리는 색·방향, 아침저녁 작은 습관']
+];
+
+function ctaHTML(where){
+  var lis = '';
+  for(var i=0;i<PAY_LIST.length;i++){
+    lis += '<li><span class="pn">' + (i+1) + '</span><span><b>' + PAY_LIST[i][0] + '</b><em>' + PAY_LIST[i][1] + '</em></span></li>';
+  }
+  return '<article class="paycard">' +
+    '<p class="pay-kicker">2027 정미년 · 큰 글씨 상세 풀이</p>' +
+    '<h3 class="serif">2027 정미년 상세 풀이 이어 보기</h3>' +
+    '<ul class="paylist">' + lis + '</ul>' +
+    '<a class="paybtn serif" href="' + PAY_URL + '&utm_content=' + where + '" target="_blank" rel="noopener">3,900원 상세 풀이 바로 보기</a>' +
+    '<p class="payways">카카오페이 · 네이버페이 · 신용카드 간편결제 가능</p>' +
+    '<p class="payhow">결제가 끝나면 화면의 [상품 링크 열기] 버튼을 한 번만 눌러 주세요.<br>자동으로 큰 글씨 상세 풀이가 열립니다.</p>' +
+    '</article>';
+}
+
+function normCode(s){ return String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); }
+function safeGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+function safeSet(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+function isUnlocked(){ return safeGet(UNLOCK_KEY) === '1'; }
+function saveSaju(d){ safeSet(STORE_KEY, JSON.stringify(d)); }
+function loadSaju(){
+  var s = safeGet(STORE_KEY); if(!s) return null;
+  try{
+    var d = JSON.parse(s);
+    if(d && d.year && d.solarY && d.solarM && d.solarD && d.worry && WORRY[d.worry]) return d;
+  }catch(e){}
+  return null;
+}
+
+var BANNER_TOP = '<span class="wb-ico" aria-hidden="true">✔</span><span><b>결제 확인 완료!</b><br>아래에서 2027년 상세 풀이를 바로 읽어 보세요.</span>';
+var BANNER_FORM = '<span class="wb-ico" aria-hidden="true">✔</span><span><b>결제 확인 완료!</b><br>생년월일을 한 번만 다시 넣어 주시면 아래에 2027년 상세 풀이가 바로 열립니다.</span>';
+
+function tagsHTML(data){
+  var cy = yearCycle(data.year);
+  var yStem = cy % 10, yBranch = cy % 12;
+  var w = WORRY[data.worry];
+  var hourTxt = data.hour < 0 ? '태어난 시 모름' : HOUR_NAME[Math.floor(data.hour)];
+  return '<span class="tag navy">' + data.year + '년생 · ' + STEM[yStem] + JI[yBranch] + '년(' + HANJA_STEM[yStem] + HANJA_JI[yBranch] + '年)</span>' +
+    '<span class="tag">' + hourTxt + '</span>' +
+    '<span class="tag red">' + w.label + '</span>';
+}
+
+function setPayVisibility(){
+  var unlocked = isUnlocked();
+  var cards = document.querySelectorAll('.paycard');
+  for(var i=0;i<cards.length;i++) cards[i].hidden = unlocked;
+  $('codeBox').hidden = unlocked;
+}
+
+function showResult(data, doScroll){
+  saveSaju(data);
+  render(data);
+  var res = $('result');
+  res.hidden = false;
+  document.documentElement.setAttribute('data-result', '1');
+  var unlocked = isUnlocked();
+  $('wonBanner').hidden = !unlocked;
+  if(unlocked) $('wonBanner').innerHTML = BANNER_TOP;
+  setPayVisibility();
+  if(unlocked){
+    renderUnlock(data);
+    $('unlockPane').hidden = false;
+  } else {
+    $('unlockPane').hidden = true;
+  }
+  if(doScroll) res.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
 function render(data){
-  var cy = yearCycle(data.year);           // 띠 기준 해 (음력이면 음력 해)
+  var cy = yearCycle(data.year);
   var yStem = cy % 10, yBranch = cy % 12;
   var dc = dayCycle(data.solarY, data.solarM, data.solarD);
   var dStem = dc % 10, dBranch = dc % 12;
@@ -401,11 +751,10 @@ function render(data){
   var br = BRANCH[yBranch], w = WORRY[data.worry];
 
   $('rTitle').innerHTML = data.year + '년생 ' + ANIMAL[yBranch] + '띠,<br>2027년은 이렇게 흐릅니다';
-  var hourTxt = data.hour < 0 ? '태어난 시 모름' : HOUR_NAME[Math.floor(data.hour)];
-  $('rTags').innerHTML =
-    '<span class="tag navy">' + data.year + '년생 · ' + STEM[yStem] + JI[yBranch] + '년(' + HANJA_STEM[yStem] + HANJA_JI[yBranch] + '年)</span>' +
-    '<span class="tag">' + hourTxt + '</span>' +
-    '<span class="tag red">' + w.label + '</span>';
+  $('rTags').innerHTML = tagsHTML(data);
+
+  $('cWorry').textContent = w.label;
+  $('rWorry').textContent = w.text;
 
   $('cBranch').textContent = ANIMAL[yBranch] + '띠 · ' + br.k;
   $('rBranch').textContent = br.t;
@@ -413,9 +762,6 @@ function render(data){
   $('cIlju').textContent = STEM[dStem] + JI[dBranch] + '일주 · ' + ELEM[el];
   $('rIlju').textContent = STEM[dStem] + JI[dBranch] + '일주(日柱)는 "' + ILJU[dc] + '" 기운을 타고났습니다. 일간은 ' + ELEM[el] + ' 기운이라, 2027 정미년은 ' + ELEM_REL[el] + '에 해당합니다.';
   $('rElem').textContent = ELEM_TEXT[el];
-
-  $('cWorry').textContent = w.title;
-  $('rWorry').textContent = w.text;
 
   var ul=$('rTips'); ul.innerHTML='';
   w.tips.forEach(function(t, i){
@@ -426,6 +772,55 @@ function render(data){
 
   var share = '2027 정미년 ' + ANIMAL[yBranch] + '띠 풀이를 무료로 봤어요. "' + br.k + '" — 내 생년월일로도 바로 볼 수 있어요.\n' + SITE;
   if(window.__setShare) window.__setShare(share);
+}
+
+function renderUnlock(data){
+  var cy = yearCycle(data.year);
+  var yBranch = cy % 12;
+  var dc = dayCycle(data.solarY, data.solarM, data.solarD);
+  var dStem = dc % 10, dBranch = dc % 12;
+  var el = Math.floor(dStem/2);
+  var w = WORRY[data.worry];
+
+  $('dTitle').innerHTML = data.year + '년생 ' + ANIMAL[yBranch] + '띠 · ' + STEM[dStem] + JI[dBranch] + '일주,' +
+    '<br>2027년 상세 풀이를 펼쳐 드립니다';
+  $('dTags').innerHTML = tagsHTML(data);
+
+  var box = $('dSections'); box.innerHTML = '';
+  SECTIONS.forEach(function(sec, i){
+    var art = document.createElement('article');
+    art.className = 'pcard';
+    var h = document.createElement('h3');
+    h.className = 'serif';
+    var no = document.createElement('span');
+    no.className = 'pno'; no.textContent = String(i + 1);
+    var ttl = document.createElement('span');
+    ttl.textContent = sec.emoji + ' ' + sec.title;
+    h.appendChild(no); h.appendChild(ttl);
+    art.appendChild(h);
+
+    var paras = [
+      sec.branch[yBranch],
+      sec.elem[el],
+      (sec.worry && sec.worry[data.worry]) ? sec.worry[data.worry] : ''
+    ];
+    paras.forEach(function(txt){
+      if(!txt) return;
+      var p = document.createElement('p');
+      p.textContent = txt;
+      art.appendChild(p);
+    });
+    if(sec.note){
+      var n = document.createElement('p');
+      n.className = 'pnote';
+      n.textContent = sec.note;
+      art.appendChild(n);
+    }
+    box.appendChild(art);
+  });
+
+  $('dFoot').innerHTML = '<b class="serif">' + data.year + '년생 ' + ANIMAL[yBranch] + '띠, 올 한 해 복 가득 받으시길 바랍니다.</b>' +
+    '복담사주 · 이 풀이는 전통 명리학을 바탕으로 한 참고 자료이며, 앞날을 단정하지 않습니다.';
 }
 
 /* ---------- form submit ---------- */
@@ -440,7 +835,7 @@ $('f').addEventListener('submit', function(e){
   var msgs=[];
   if(!y || !m || !d) msgs.push('생년월일(년·월·일)을 모두 골라 주세요.');
   if(!sexEl) msgs.push('성별을 골라 주세요.');
-  if(!worryEl) msgs.push('요즘 가장 마음 쓰이는 것을 하나 골라 주세요.');
+  if(!worryEl) msgs.push('제일 궁금한 것을 하나 눌러 주세요.');
   if(msgs.length){ err.textContent = msgs.join(' '); err.classList.add('on'); err.scrollIntoView({behavior:'smooth', block:'center'}); return; }
   err.classList.remove('on');
 
@@ -454,12 +849,36 @@ $('f').addEventListener('submit', function(e){
     if(dt.getMonth()!==m-1 || dt.getDate()!==d){ err.textContent='달력에 없는 날짜입니다. 날짜를 다시 확인해 주세요.'; err.classList.add('on'); return; }
   }
 
-  render({year:y, solarY:sol.y, solarM:sol.m, solarD:sol.d, hour:hour, worry:worryEl.value, cal:cal, sex:sexEl.value});
-
-  var res=$('result'); res.hidden=false;
-  document.documentElement.setAttribute('data-result','1');
-  res.scrollIntoView({behavior:'smooth', block:'start'});
+  showResult({year:y, solarY:sol.y, solarM:sol.m, solarD:sol.d, hour:hour, worry:worryEl.value, cal:cal, sex:sexEl.value}, true);
 });
+
+/* ---------- 열람 코드 ---------- */
+$('codeToggle').addEventListener('click', function(){
+  var p = $('codePanel');
+  var open = p.hidden;
+  p.hidden = !open;
+  this.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if(open){ $('codeInput').focus(); }
+});
+
+function tryCode(){
+  var err = $('codeErr');
+  var v = $('codeInput').value;
+  if(normCode(v) === PASS_CODE){
+    safeSet(UNLOCK_KEY, '1');
+    err.classList.remove('on'); err.textContent = '';
+    var data = loadSaju();
+    if(data){
+      showResult(data, false);
+      $('unlockPane').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  } else {
+    err.textContent = '열람 코드가 맞지 않습니다. 결제하실 때 받으신 안내를 다시 확인해 주세요.';
+    err.classList.add('on');
+  }
+}
+$('codeBtn').addEventListener('click', tryCode);
+$('codeInput').addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); tryCode(); } });
 
 /* ---------- copy share ---------- */
 $('copyBtn').addEventListener('click', function(){
@@ -477,11 +896,43 @@ $('copyBtn').addEventListener('click', function(){
   }
 });
 
-$('againBtn').addEventListener('click', function(){
+$('resetBtn').addEventListener('click', function(){
   $('result').hidden=true;
   document.documentElement.removeAttribute('data-result');
   $('f').scrollIntoView({behavior:'smooth', block:'start'});
 });
+
+/* ---------- init: 결제 카드 2곳 · ?code 자동 해제 · 저장된 사주 복원 ---------- */
+(function init(){
+  $('ctaMid').innerHTML = ctaHTML('mid');
+  $('ctaBottom').innerHTML = ctaHTML('bottom');
+
+  var code = null;
+  try{ code = new URLSearchParams(location.search).get('code'); }catch(e){ code = null; }
+  if(code && normCode(code) === PASS_CODE){
+    safeSet(UNLOCK_KEY, '1');
+    try{
+      var u = new URL(location.href);
+      u.searchParams.delete('code');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    }catch(e){}
+  }
+
+  setPayVisibility();
+  if(isUnlocked()){
+    var data = loadSaju();
+    if(data){
+      showResult(data, false);
+      $('wonBanner').hidden = false;
+      $('wonBanner').innerHTML = BANNER_TOP;
+      setTimeout(function(){ $('result').scrollIntoView({behavior:'auto', block:'start'}); }, 60);
+    } else {
+      $('wonBanner').hidden = false;
+      $('wonBanner').innerHTML = BANNER_FORM;
+      setTimeout(function(){ $('f').scrollIntoView({behavior:'auto', block:'start'}); }, 60);
+    }
+  }
+})();
 })();
 </script>
 </body>
